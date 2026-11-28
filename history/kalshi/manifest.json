@@ -1325,9 +1325,9 @@
 "rows": 41
 },
 "KXAOCMAMDANICOMBO-28MAR": {
-"fetched": "2026-11-20",
+"fetched": "2026-11-28",
 "final": false,
-"rows": 100
+"rows": 173
 },
 "KXAOCRUN-28": {
 "fetched": "2026-11-24",
@@ -3745,9 +3745,9 @@
 "rows": 552
 },
 "KXCPIPARTYCOMBO-30MAR": {
-"fetched": "2026-11-20",
+"fetched": "2026-11-28",
 "final": false,
-"rows": 80
+"rows": 138
 },
 "KXCPSBOARDPRES-26NOV03": {
 "fetched": "2026-11-09",
@@ -11585,9 +11585,9 @@
 "rows": 15
 },
 "KXINXPARTYCOMBO-30JAN": {
-"fetched": "2026-11-20",
+"fetched": "2026-11-28",
 "final": false,
-"rows": 100
+"rows": 177
 },
 "KXIRELANDPARTY": {
 "fetched": "2026-10-27",
@@ -11850,9 +11850,9 @@
 "rows": 350
 },
 "KXJOHANNESBURGMAYOR-26DEC31": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 625
+"fetched": "2026-11-28",
+"final": true,
+"rows": 642
 },
 "KXJONESDROPOUT-25NOV04": {
 "fetched": "2026-10-27",
@@ -13140,9 +13140,9 @@
 "rows": 85
 },
 "KXLEPENEURCOMBO-27JUN": {
-"fetched": "2026-11-20",
+"fetched": "2026-11-28",
 "final": false,
-"rows": 100
+"rows": 178
 },
 "KXLEXMAYOR-26": {
 "fetched": "2026-11-04",
@@ -15670,9 +15670,9 @@
 "rows": 1194
 },
 "KXMIDTERMMOV-MSSEND": {
-"fetched": "2026-11-20",
+"fetched": "2026-11-28",
 "final": false,
-"rows": 236
+"rows": 319
 },
 "KXMIDTERMMOV-MSSENR": {
 "fetched": "2026-11-12",
@@ -16605,9 +16605,9 @@
 "rows": 1217
 },
 "KXMIDTERMMOV-TN04R": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 1447
+"fetched": "2026-11-28",
+"final": true,
+"rows": 1468
 },
 "KXMIDTERMMOV-TN05D": {
 "fetched": "2026-11-04",
@@ -20540,9 +20540,9 @@
 "rows": 160
 },
 "KXNEWZEALANDPARLI-26DEC31": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 1391
+"fetched": "2026-11-28",
+"final": true,
+"rows": 1412
 },
 "KXNEXTCANADAPM-26": {
 "fetched": "2026-10-27",
@@ -25470,9 +25470,9 @@
 "rows": 155
 },
 "KXSTATEBALLOTMEASURE-RI": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 432
+"fetched": "2026-11-28",
+"final": true,
+"rows": 434
 },
 "KXSTATEBALLOTMEASURE-SD": {
 "fetched": "2026-11-04",
