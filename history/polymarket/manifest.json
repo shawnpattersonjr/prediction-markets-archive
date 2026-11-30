@@ -3150,9 +3150,9 @@
 "rows": 23
 },
 "1305076": {
-"fetched": "2026-11-27",
-"final": false,
-"rows": 91
+"fetched": "2026-11-30",
+"final": true,
+"rows": 95
 },
 "1305327": {
 "fetched": "2026-11-27",
@@ -3205,9 +3205,9 @@
 "rows": 252
 },
 "1309368": {
-"fetched": "2026-11-27",
-"final": false,
-"rows": 90
+"fetched": "2026-11-30",
+"final": true,
+"rows": 94
 },
 "1309394": {
 "fetched": "2026-11-27",
@@ -3220,9 +3220,9 @@
 "rows": 184
 },
 "1309406": {
-"fetched": "2026-11-27",
-"final": false,
-"rows": 92
+"fetched": "2026-11-30",
+"final": true,
+"rows": 96
 },
 "1309464": {
 "fetched": "2026-11-27",
@@ -10435,9 +10435,9 @@
 "rows": 151
 },
 "700891": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 510
+"fetched": "2026-11-30",
+"final": true,
+"rows": 530
 },
 "703403": {
 "fetched": "2026-11-24",
@@ -14265,9 +14265,9 @@
 "rows": 400
 },
 "848418": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 379
+"fetched": "2026-11-30",
+"final": true,
+"rows": 395
 },
 "848435": {
 "fetched": "2026-11-29",
@@ -14280,14 +14280,14 @@
 "rows": 204
 },
 "848438": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 572
+"fetched": "2026-11-30",
+"final": true,
+"rows": 596
 },
 "848447": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 186
+"fetched": "2026-11-30",
+"final": true,
+"rows": 194
 },
 "848448": {
 "fetched": "2026-11-24",
@@ -14295,9 +14295,9 @@
 "rows": 189
 },
 "848449": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 289
+"fetched": "2026-11-30",
+"final": true,
+"rows": 301
 },
 "848453": {
 "fetched": "2026-11-29",
@@ -14305,9 +14305,9 @@
 "rows": 587
 },
 "848479": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 181
+"fetched": "2026-11-30",
+"final": true,
+"rows": 189
 },
 "848480": {
 "fetched": "2026-11-24",
@@ -14315,24 +14315,24 @@
 "rows": 465
 },
 "848481": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 285
+"fetched": "2026-11-30",
+"final": true,
+"rows": 297
 },
 "848490": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 581
+"fetched": "2026-11-30",
+"final": true,
+"rows": 605
 },
 "848491": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 383
+"fetched": "2026-11-30",
+"final": true,
+"rows": 399
 },
 "848492": {
-"fetched": "2026-11-24",
-"final": false,
-"rows": 288
+"fetched": "2026-11-30",
+"final": true,
+"rows": 300
 },
 "850638": {
 "fetched": "2026-11-06",
