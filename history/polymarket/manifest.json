@@ -2320,49 +2320,49 @@
 "rows": 288
 },
 "1231977": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 206
+"fetched": "2026-12-08",
+"final": true,
+"rows": 218
 },
 "1231986": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 215
+"fetched": "2026-12-08",
+"final": true,
+"rows": 227
 },
 "1231987": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 200
+"fetched": "2026-12-08",
+"final": true,
+"rows": 206
 },
 "1231988": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 201
-},
-"1231989": {
-"fetched": "2026-12-03",
-"final": false,
+"fetched": "2026-12-08",
+"final": true,
 "rows": 210
 },
+"1231989": {
+"fetched": "2026-12-08",
+"final": true,
+"rows": 219
+},
 "1231990": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 216
+"fetched": "2026-12-08",
+"final": true,
+"rows": 234
 },
 "1231991": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 215
+"fetched": "2026-12-08",
+"final": true,
+"rows": 227
 },
 "1231992": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 196
+"fetched": "2026-12-08",
+"final": true,
+"rows": 202
 },
 "1231993": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 170
+"fetched": "2026-12-08",
+"final": true,
+"rows": 176
 },
 "1231994": {
 "fetched": "2026-12-03",
@@ -2385,9 +2385,9 @@
 "rows": 173
 },
 "1232024": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 37
+"fetched": "2026-12-08",
+"final": true,
+"rows": 40
 },
 "1232025": {
 "fetched": "2026-12-02",
@@ -2400,9 +2400,9 @@
 "rows": 31
 },
 "1232032": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 37
+"fetched": "2026-12-08",
+"final": true,
+"rows": 40
 },
 "1232033": {
 "fetched": "2026-12-02",
@@ -2415,9 +2415,9 @@
 "rows": 203
 },
 "1232316": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 135
+"fetched": "2026-12-08",
+"final": true,
+"rows": 147
 },
 "1232328": {
 "fetched": "2026-12-02",
@@ -2430,9 +2430,9 @@
 "rows": 172
 },
 "1232330": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 255
+"fetched": "2026-12-08",
+"final": true,
+"rows": 276
 },
 "1232331": {
 "fetched": "2026-12-02",
@@ -2455,9 +2455,9 @@
 "rows": 164
 },
 "1232337": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 175
+"fetched": "2026-12-08",
+"final": true,
+"rows": 190
 },
 "1232338": {
 "fetched": "2026-12-02",
@@ -3155,34 +3155,34 @@
 "rows": 95
 },
 "1305327": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 113
+"fetched": "2026-12-08",
+"final": true,
+"rows": 122
 },
 "1305343": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 112
+"fetched": "2026-12-08",
+"final": true,
+"rows": 124
 },
 "1305361": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 113
+"fetched": "2026-12-08",
+"final": true,
+"rows": 121
 },
 "1305362": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 116
+"fetched": "2026-12-08",
+"final": true,
+"rows": 124
 },
 "1305363": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 56
+"fetched": "2026-12-08",
+"final": true,
+"rows": 60
 },
 "1305364": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 84
+"fetched": "2026-12-08",
+"final": true,
+"rows": 93
 },
 "1305426": {
 "fetched": "2026-12-05",
@@ -3190,9 +3190,9 @@
 "rows": 227
 },
 "1305449": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 246
+"fetched": "2026-12-08",
+"final": true,
+"rows": 264
 },
 "1305459": {
 "fetched": "2026-11-06",
@@ -3200,9 +3200,9 @@
 "rows": 1
 },
 "1305501": {
-"fetched": "2026-12-05",
-"final": false,
-"rows": 292
+"fetched": "2026-12-08",
+"final": true,
+"rows": 310
 },
 "1309368": {
 "fetched": "2026-11-30",
@@ -3985,9 +3985,9 @@
 "rows": 27
 },
 "1453306": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 53
+"fetched": "2026-12-08",
+"final": true,
+"rows": 60
 },
 "1463104": {
 "fetched": "2026-12-05",
@@ -4000,8 +4000,8 @@
 "rows": 30
 },
 "1467591": {
-"fetched": "2026-12-06",
-"final": false,
+"fetched": "2026-12-08",
+"final": true,
 "rows": 6
 },
 "1469648": {
@@ -4080,9 +4080,9 @@
 "rows": 4
 },
 "1491781": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 2
+"fetched": "2026-12-08",
+"final": true,
+"rows": 4
 },
 "1491823": {
 "fetched": "2026-12-03",
@@ -4573,6 +4573,246 @@
 "fetched": "2026-12-05",
 "final": false,
 "rows": 12
+},
+"1524563": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 7
+},
+"1524566": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 5
+},
+"1524614": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1524615": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 3
+},
+"1524684": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 7
+},
+"1525788": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1525905": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 10
+},
+"1525906": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 5
+},
+"1525907": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 12
+},
+"1525908": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 6
+},
+"1525909": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 8
+},
+"1525929": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 13
+},
+"1525930": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 7
+},
+"1525932": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 3
+},
+"1525934": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 6
+},
+"1525943": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 3
+},
+"1525944": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1525945": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 5
+},
+"1525946": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 4
+},
+"1528783": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 15
+},
+"1529238": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529239": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529240": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529241": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529242": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529243": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529244": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529245": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529246": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529247": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529248": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529249": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529250": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 5
+},
+"1529251": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 7
+},
+"1529252": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 7
+},
+"1529253": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 12
+},
+"1529254": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 7
+},
+"1529501": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529502": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529503": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529504": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529505": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529506": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529507": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529508": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529509": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529510": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
+},
+"1529511": {
+"fetched": "2026-12-08",
+"final": false,
+"rows": 2
 },
 "160533": {
 "fetched": "2026-11-06",
@@ -11945,9 +12185,9 @@
 "rows": 1102
 },
 "797329": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 1123
+"fetched": "2026-12-08",
+"final": true,
+"rows": 1143
 },
 "797330": {
 "fetched": "2026-12-03",
@@ -12940,9 +13180,9 @@
 "rows": 628
 },
 "826548": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 428
+"fetched": "2026-12-08",
+"final": true,
+"rows": 440
 },
 "826557": {
 "fetched": "2026-12-03",
@@ -13480,9 +13720,9 @@
 "rows": 266
 },
 "830755": {
-"fetched": "2026-12-02",
-"final": false,
-"rows": 1150
+"fetched": "2026-12-08",
+"final": true,
+"rows": 1198
 },
 "830756": {
 "fetched": "2026-11-16",
@@ -14240,34 +14480,34 @@
 "rows": 877
 },
 "834610": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 832
+"fetched": "2026-12-08",
+"final": true,
+"rows": 848
 },
 "834627": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 1056
+"fetched": "2026-12-08",
+"final": true,
+"rows": 1076
 },
 "834628": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 1031
+"fetched": "2026-12-08",
+"final": true,
+"rows": 1051
 },
 "834629": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 1046
+"fetched": "2026-12-08",
+"final": true,
+"rows": 1066
 },
 "834630": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 1056
+"fetched": "2026-12-08",
+"final": true,
+"rows": 1076
 },
 "834631": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 853
+"fetched": "2026-12-08",
+"final": true,
+"rows": 869
 },
 "834632": {
 "fetched": "2026-11-26",
@@ -14275,9 +14515,9 @@
 "rows": 979
 },
 "834633": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 1065
+"fetched": "2026-12-08",
+"final": true,
+"rows": 1085
 },
 "834634": {
 "fetched": "2026-11-26",
@@ -15665,9 +15905,9 @@
 "rows": 702
 },
 "870917": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 796
+"fetched": "2026-12-08",
+"final": true,
+"rows": 812
 },
 "870918": {
 "fetched": "2026-11-12",
@@ -15860,9 +16100,9 @@
 "rows": 785
 },
 "881573": {
-"fetched": "2026-12-02",
-"final": false,
-"rows": 661
+"fetched": "2026-12-08",
+"final": true,
+"rows": 689
 },
 "881574": {
 "fetched": "2026-11-16",
@@ -15870,9 +16110,9 @@
 "rows": 637
 },
 "881650": {
-"fetched": "2026-12-02",
-"final": false,
-"rows": 97
+"fetched": "2026-12-08",
+"final": true,
+"rows": 101
 },
 "881687": {
 "fetched": "2026-10-29",
@@ -18025,24 +18265,24 @@
 "rows": 676
 },
 "955859": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 675
+"fetched": "2026-12-08",
+"final": true,
+"rows": 691
 },
 "955860": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 755
+"fetched": "2026-12-08",
+"final": true,
+"rows": 773
 },
 "955861": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 823
+"fetched": "2026-12-08",
+"final": true,
+"rows": 843
 },
 "955862": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 843
+"fetched": "2026-12-08",
+"final": true,
+"rows": 863
 },
 "955863": {
 "fetched": "2026-12-04",
@@ -18640,9 +18880,9 @@
 "rows": 442
 },
 "990168": {
-"fetched": "2026-12-03",
-"final": false,
-"rows": 550
+"fetched": "2026-12-08",
+"final": true,
+"rows": 557
 },
 "990635": {
 "fetched": "2026-11-03",
