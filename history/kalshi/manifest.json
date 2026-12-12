@@ -980,7 +980,7 @@
 "rows": 92
 },
 "KXADSPEND-26DEC31": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
 "rows": 110
 },
@@ -1005,29 +1005,29 @@
 "rows": 5062
 },
 "KXAGCOMMRACE-KY-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAGCOMMRACE-LA-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXAGCOMMRACE-MS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAGCOMMRACE-NC-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 43
+"rows": 55
 },
 "KXAGCOMMRACE-WV-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXAGNOMAZR-26": {
 "fetched": "2026-10-27",
@@ -1090,69 +1090,69 @@
 "rows": 413
 },
 "KXAGRACE-IN-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 43
+"rows": 55
 },
 "KXAGRACE-KY-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAGRACE-LA-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXAGRACE-MO-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAGRACE-MS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 52
 },
 "KXAGRACE-MT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXAGRACE-NC-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 43
+"rows": 55
 },
 "KXAGRACE-OR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAGRACE-PA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 56
 },
 "KXAGRACE-UT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXAGRACE-VT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 36
+"rows": 47
 },
 "KXAGRACE-WA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXAGRACE-WV-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXAGUASCALIENTESGOV-27JUN06": {
 "fetched": "2026-12-11",
@@ -1720,54 +1720,54 @@
 "rows": 760
 },
 "KXAUDITORRACE-KY-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAUDITORRACE-MS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAUDITORRACE-MT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXAUDITORRACE-NC-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 56
 },
 "KXAUDITORRACE-ND-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 36
+"rows": 47
 },
 "KXAUDITORRACE-PA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 56
 },
 "KXAUDITORRACE-UT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 41
+"rows": 52
 },
 "KXAUDITORRACE-VT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXAUDITORRACE-WA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXAUDITORRACE-WV-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXAUGRECESSCAB-26AUG08": {
 "fetched": "2026-10-27",
@@ -2035,9 +2035,9 @@
 "rows": 148
 },
 "KXBCSGOV-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 54
+"rows": 74
 },
 "KXBEDFORDMAYOR-27MAY06": {
 "fetched": "2026-12-11",
@@ -2195,9 +2195,9 @@
 "rows": 346
 },
 "KXBLUEWAVE08COMBO-27FEB": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 30
+"rows": 35
 },
 "KXBLUEWAVECOMBO-27FEB": {
 "fetched": "2026-11-27",
@@ -2335,9 +2335,9 @@
 "rows": 112
 },
 "KXBRDEFMIN-26OCT25": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 234
+"rows": 277
 },
 "KXBRDEP-26OCT04": {
 "fetched": "2026-10-27",
@@ -2350,14 +2350,14 @@
 "rows": 230
 },
 "KXBRFINMIN-26OCT25": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 283
+"rows": 323
 },
 "KXBRFORMIN-26OCT25": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 216
+"rows": 246
 },
 "KXBRGOVMOSTSEATS-26OCT04": {
 "fetched": "2026-10-27",
@@ -2590,9 +2590,9 @@
 "rows": 119
 },
 "KXCABALLOTMEASURES-26NOV03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 1527
+"fetched": "2026-12-12",
+"final": true,
+"rows": 1528
 },
 "KXCABFAIL": {
 "fetched": "2026-10-27",
@@ -3350,9 +3350,9 @@
 "rows": 105
 },
 "KXCAPROP42V40-26DEC11": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 43
+"fetched": "2026-12-12",
+"final": true,
+"rows": 44
 },
 "KXCAPROP50OUTPERFORMVOTEHUB-25NOV04": {
 "fetched": "2026-10-27",
@@ -3405,9 +3405,9 @@
 "rows": 316
 },
 "KXCAWEALTHTAXMOVD-CAWEALTHTAX26NO": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 517
+"fetched": "2026-12-12",
+"final": true,
+"rows": 525
 },
 "KXCAWEALTHTAXMOVD-CAWEALTHTAX26YES": {
 "fetched": "2026-11-10",
@@ -3640,9 +3640,9 @@
 "rows": 1781
 },
 "KXCOLIMAGOV-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 48
+"rows": 68
 },
 "KXCOLLINCOUNTYJUDGE-26": {
 "fetched": "2026-11-16",
@@ -3994,6 +3994,11 @@
 "final": false,
 "rows": 7
 },
+"KXDCCONPARTYCOMBO-30MAR": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 8
+},
 "KXDCDELD-26": {
 "fetched": "2026-10-27",
 "final": true,
@@ -4010,19 +4015,24 @@
 "rows": 1920
 },
 "KXDCMINWAGEBALLOT-26NOV": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 11
+"rows": 18
 },
 "KXDCMINWAGEPASS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 10
+"rows": 17
 },
 "KXDEALR-26": {
 "fetched": "2026-10-27",
 "final": true,
 "rows": 411
+},
+"KXDEBTPARTYCOMBO-30FEB": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 10
 },
 "KXDECLAREPRESFIRSTD-28NOV01": {
 "fetched": "2026-12-11",
@@ -4130,9 +4140,9 @@
 "rows": 789
 },
 "KXDEMSTATESWEEP-28DEC05": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 258
+"rows": 329
 },
 "KXDEMSWEEP-25NOV04": {
 "fetched": "2026-10-27",
@@ -4290,9 +4300,9 @@
 "rows": 274
 },
 "KXDNCDEBATEBAR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 9
+"rows": 15
 },
 "KXDOMINICANREPUBLICDEPUTIES-28": {
 "fetched": "2026-12-11",
@@ -4778,6 +4788,11 @@
 "fetched": "2026-10-27",
 "final": true,
 "rows": 32
+},
+"KXECPRES-29JUL18": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 12
 },
 "KXECSUNBELTSWEEP": {
 "fetched": "2026-10-27",
@@ -5610,9 +5625,9 @@
 "rows": 625
 },
 "KXFRPRES1RREGIONS-27-1": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 14
+"rows": 115
 },
 "KXFRPRESADVANCE-26APR18": {
 "fetched": "2026-12-11",
@@ -5900,9 +5915,9 @@
 "rows": 288
 },
 "KXGENERALCOUNTY-GOVPARTYCA-26": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 347
+"fetched": "2026-12-12",
+"final": true,
+"rows": 353
 },
 "KXGENERALCOUNTY-GOVPARTYFL-26": {
 "fetched": "2026-11-17",
@@ -6325,9 +6340,9 @@
 "rows": 605
 },
 "KXGOPSTATESWEEP-28DEC05": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 319
+"rows": 401
 },
 "KXGOPTRIFECTA-26NOV03": {
 "fetched": "2026-11-14",
@@ -6580,14 +6595,14 @@
 "rows": 188
 },
 "KXGOVNOM-DER-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 102
+"rows": 134
 },
 "KXGOVNOM-IND-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 177
+"rows": 225
 },
 "KXGOVNOM-INR-28": {
 "fetched": "2026-12-11",
@@ -6595,9 +6610,9 @@
 "rows": 182
 },
 "KXGOVNOM-MOD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 154
+"rows": 208
 },
 "KXGOVNOM-MOR-28": {
 "fetched": "2026-12-11",
@@ -6625,64 +6640,64 @@
 "rows": 162
 },
 "KXGOVNOM-NCD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 156
+"rows": 194
 },
 "KXGOVNOM-NCR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 200
+"rows": 258
 },
 "KXGOVNOM-NDD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 134
-},
-"KXGOVNOM-NDR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 178
-},
-"KXGOVNOM-NHD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 171
-},
-"KXGOVNOM-NHR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
 "rows": 176
 },
-"KXGOVNOM-UTD-28": {
-"fetched": "2026-12-04",
+"KXGOVNOM-NDR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 155
+"rows": 226
+},
+"KXGOVNOM-NHD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 224
+},
+"KXGOVNOM-NHR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 224
+},
+"KXGOVNOM-UTD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 209
 },
 "KXGOVNOM-UTR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 242
+"rows": 308
 },
 "KXGOVNOM-VTD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 132
+"rows": 168
 },
 "KXGOVNOM-VTR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 68
+"rows": 92
 },
 "KXGOVNOM-WVD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 173
+"rows": 221
 },
 "KXGOVNOM-WVR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 185
+"rows": 232
 },
 "KXGOVNVNOMD-26": {
 "fetched": "2026-10-27",
@@ -6740,9 +6755,9 @@
 "rows": 60
 },
 "KXGOVRACE-TX-30": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXGOVRACE-VA-29": {
 "fetched": "2026-12-11",
@@ -6940,9 +6955,9 @@
 "rows": 340
 },
 "KXGUERREROGOV-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 62
 },
 "KXGUINEAREF-25": {
 "fetched": "2026-10-28",
@@ -7040,9 +7055,9 @@
 "rows": 208
 },
 "KXHILTONOUTPERFORMRCP-26NOV03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 48
+"fetched": "2026-12-12",
+"final": true,
+"rows": 49
 },
 "KXHINSONMARSHALL-26DEC07": {
 "fetched": "2026-12-03",
@@ -11240,9 +11255,9 @@
 "rows": 63
 },
 "KXHOUSESUPERPACPLEDGE-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 9
+"rows": 11
 },
 "KXHOUSETURNOUT-26NOV03": {
 "fetched": "2026-12-11",
@@ -11710,9 +11725,9 @@
 "rows": 871
 },
 "KXINDONESIAVP-27FEB01": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 22
+"fetched": "2026-12-12",
+"final": true,
+"rows": 36
 },
 "KXINPRIMARY-01D26": {
 "fetched": "2026-10-27",
@@ -11785,34 +11800,34 @@
 "rows": 161
 },
 "KXINSCOMMRACE-DE-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXINSCOMMRACE-LA-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXINSCOMMRACE-MS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 41
+"rows": 52
 },
 "KXINSCOMMRACE-NC-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 56
 },
 "KXINSCOMMRACE-ND-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 36
+"rows": 47
 },
 "KXINSCOMMRACE-WA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXINSCOMOKNOMR-26": {
 "fetched": "2026-10-28",
@@ -11928,6 +11943,11 @@
 "fetched": "2026-12-11",
 "final": true,
 "rows": 2359
+},
+"KXISRAELPMNEXT-35JAN01": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 15
 },
 "KXISRAELPRES-28JUN24": {
 "fetched": "2026-12-08",
@@ -13085,9 +13105,9 @@
 "rows": 267
 },
 "KXKYLAMSGOVCOMBO-27NOV30": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 249
+"rows": 298
 },
 "KXKYPRIMARY-01R26": {
 "fetched": "2026-10-27",
@@ -13489,6 +13509,16 @@
 "final": true,
 "rows": 0
 },
+"KXLOCALELECTION-27ILELGINMAYOR": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 2
+},
+"KXLOCALELECTION-27WIGREENBAYMAYOR": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 8
+},
 "KXLOCALIN-27INDIANAPOLISMAYOR": {
 "fetched": "2026-12-11",
 "final": false,
@@ -13508,6 +13538,11 @@
 "fetched": "2026-12-11",
 "final": false,
 "rows": 0
+},
+"KXLOCALOK-27WARRACRESMAYOR": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 3
 },
 "KXLOCALOK-27YUKONMAYOR": {
 "fetched": "2026-12-11",
@@ -13640,39 +13675,39 @@
 "rows": 853
 },
 "KXLTGOVRACE-DE-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXLTGOVRACE-LA-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXLTGOVRACE-MO-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXLTGOVRACE-MS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 53
 },
 "KXLTGOVRACE-NC-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 56
 },
 "KXLTGOVRACE-VT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 41
+"rows": 53
 },
 "KXLTGOVRACE-WA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXLTGOVRI-26": {
 "fetched": "2026-11-04",
@@ -13965,9 +14000,9 @@
 "rows": 539
 },
 "KXMAYORBARCELONA-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 12
+"rows": 49
 },
 "KXMAYORBOSTON-25": {
 "fetched": "2026-10-27",
@@ -14020,9 +14055,9 @@
 "rows": 2562
 },
 "KXMAYORLA-30": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 181
+"rows": 230
 },
 "KXMAYORMIA-25": {
 "fetched": "2026-10-27",
@@ -14280,19 +14315,19 @@
 "rows": 767
 },
 "KXMEXCOALREG-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 16
+"rows": 23
 },
 "KXMEXCOALSEATS-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 100
+"rows": 147
 },
 "KXMEXGOVCOUNT-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 108
+"rows": 160
 },
 "KXMEXICODEPUTIES-27": {
 "fetched": "2026-12-11",
@@ -14300,9 +14335,9 @@
 "rows": 2132
 },
 "KXMEXICODEPUTIES2ND-27-2": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 94
+"rows": 126
 },
 "KXMEXICOPRES-30JUN02": {
 "fetched": "2026-12-11",
@@ -14315,9 +14350,9 @@
 "rows": 134
 },
 "KXMEXTURNOUT-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 113
+"rows": 166
 },
 "KXMI11D-26": {
 "fetched": "2026-10-27",
@@ -14530,24 +14565,24 @@
 "rows": 393
 },
 "KXMIDTERMMOV-CA01D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 673
+"fetched": "2026-12-12",
+"final": true,
+"rows": 679
 },
 "KXMIDTERMMOV-CA02D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 619
+"fetched": "2026-12-12",
+"final": true,
+"rows": 624
 },
 "KXMIDTERMMOV-CA03D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 733
+"fetched": "2026-12-12",
+"final": true,
+"rows": 743
 },
 "KXMIDTERMMOV-CA04EJON": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 315
+"fetched": "2026-12-12",
+"final": true,
+"rows": 321
 },
 "KXMIDTERMMOV-CA04MTHO": {
 "fetched": "2026-11-18",
@@ -14555,14 +14590,14 @@
 "rows": 419
 },
 "KXMIDTERMMOV-CA05R": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 646
+"fetched": "2026-12-12",
+"final": true,
+"rows": 651
 },
 "KXMIDTERMMOV-CA07DMAT": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 488
+"fetched": "2026-12-12",
+"final": true,
+"rows": 493
 },
 "KXMIDTERMMOV-CA07MVAN": {
 "fetched": "2026-11-18",
@@ -14570,19 +14605,19 @@
 "rows": 329
 },
 "KXMIDTERMMOV-CA08D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 643
+"fetched": "2026-12-12",
+"final": true,
+"rows": 649
 },
 "KXMIDTERMMOV-CA09D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 736
+"fetched": "2026-12-12",
+"final": true,
+"rows": 747
 },
 "KXMIDTERMMOV-CA10D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 601
+"fetched": "2026-12-12",
+"final": true,
+"rows": 604
 },
 "KXMIDTERMMOV-CA11CCHA": {
 "fetched": "2026-11-07",
@@ -14590,9 +14625,9 @@
 "rows": 173
 },
 "KXMIDTERMMOV-CA11SWIE": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 430
+"fetched": "2026-12-12",
+"final": true,
+"rows": 436
 },
 "KXMIDTERMMOV-CA12JJOY": {
 "fetched": "2026-11-04",
@@ -14600,19 +14635,19 @@
 "rows": 69
 },
 "KXMIDTERMMOV-CA12LSIM": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 716
+"fetched": "2026-12-12",
+"final": true,
+"rows": 728
 },
 "KXMIDTERMMOV-CA13D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 643
+"fetched": "2026-12-12",
+"final": true,
+"rows": 650
 },
 "KXMIDTERMMOV-CA14AWAH": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 498
+"fetched": "2026-12-12",
+"final": true,
+"rows": 508
 },
 "KXMIDTERMMOV-CA14MHER": {
 "fetched": "2026-11-18",
@@ -14620,44 +14655,44 @@
 "rows": 72
 },
 "KXMIDTERMMOV-CA15D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 595
+"fetched": "2026-12-12",
+"final": true,
+"rows": 599
 },
 "KXMIDTERMMOV-CA16D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 632
+"fetched": "2026-12-12",
+"final": true,
+"rows": 641
 },
 "KXMIDTERMMOV-CA17D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 640
+"fetched": "2026-12-12",
+"final": true,
+"rows": 643
 },
 "KXMIDTERMMOV-CA18D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 649
+"fetched": "2026-12-12",
+"final": true,
+"rows": 658
 },
 "KXMIDTERMMOV-CA19D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 627
+"fetched": "2026-12-12",
+"final": true,
+"rows": 631
 },
 "KXMIDTERMMOV-CA20R": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 716
+"fetched": "2026-12-12",
+"final": true,
+"rows": 725
 },
 "KXMIDTERMMOV-CA21D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 745
+"fetched": "2026-12-12",
+"final": true,
+"rows": 756
 },
 "KXMIDTERMMOV-CA22D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 507
+"fetched": "2026-12-12",
+"final": true,
+"rows": 514
 },
 "KXMIDTERMMOV-CA22R": {
 "fetched": "2026-11-05",
@@ -14665,34 +14700,34 @@
 "rows": 122
 },
 "KXMIDTERMMOV-CA23R": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 683
+"fetched": "2026-12-12",
+"final": true,
+"rows": 691
 },
 "KXMIDTERMMOV-CA24D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 758
+"fetched": "2026-12-12",
+"final": true,
+"rows": 767
 },
 "KXMIDTERMMOV-CA25D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 655
+"fetched": "2026-12-12",
+"final": true,
+"rows": 664
 },
 "KXMIDTERMMOV-CA26D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 605
+"fetched": "2026-12-12",
+"final": true,
+"rows": 612
 },
 "KXMIDTERMMOV-CA27D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 651
+"fetched": "2026-12-12",
+"final": true,
+"rows": 657
 },
 "KXMIDTERMMOV-CA28D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 678
+"fetched": "2026-12-12",
+"final": true,
+"rows": 685
 },
 "KXMIDTERMMOV-CA29ADUE": {
 "fetched": "2026-11-07",
@@ -14700,34 +14735,34 @@
 "rows": 98
 },
 "KXMIDTERMMOV-CA29LRIV": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 527
+"fetched": "2026-12-12",
+"final": true,
+"rows": 533
 },
 "KXMIDTERMMOV-CA30D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 610
+"fetched": "2026-12-12",
+"final": true,
+"rows": 617
 },
 "KXMIDTERMMOV-CA31D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 625
+"fetched": "2026-12-12",
+"final": true,
+"rows": 633
 },
 "KXMIDTERMMOV-CA32D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 629
+"fetched": "2026-12-12",
+"final": true,
+"rows": 633
 },
 "KXMIDTERMMOV-CA33D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 717
+"fetched": "2026-12-12",
+"final": true,
+"rows": 728
 },
 "KXMIDTERMMOV-CA34AGON": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 414
+"fetched": "2026-12-12",
+"final": true,
+"rows": 420
 },
 "KXMIDTERMMOV-CA34JGOM": {
 "fetched": "2026-11-05",
@@ -14735,34 +14770,34 @@
 "rows": 175
 },
 "KXMIDTERMMOV-CA35D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 659
+"fetched": "2026-12-12",
+"final": true,
+"rows": 669
 },
 "KXMIDTERMMOV-CA36D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 642
+"fetched": "2026-12-12",
+"final": true,
+"rows": 647
 },
 "KXMIDTERMMOV-CA37SKAM": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 732
+"fetched": "2026-12-12",
+"final": true,
+"rows": 740
 },
 "KXMIDTERMMOV-CA38D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 793
+"fetched": "2026-12-12",
+"final": true,
+"rows": 805
 },
 "KXMIDTERMMOV-CA39D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 683
+"fetched": "2026-12-12",
+"final": true,
+"rows": 690
 },
 "KXMIDTERMMOV-CA40KCAL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 477
+"fetched": "2026-12-12",
+"final": true,
+"rows": 482
 },
 "KXMIDTERMMOV-CA40YKIM": {
 "fetched": "2026-11-18",
@@ -14770,44 +14805,44 @@
 "rows": 278
 },
 "KXMIDTERMMOV-CA41D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 644
+"fetched": "2026-12-12",
+"final": true,
+"rows": 651
 },
 "KXMIDTERMMOV-CA42D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 682
+"fetched": "2026-12-12",
+"final": true,
+"rows": 691
 },
 "KXMIDTERMMOV-CA43D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 675
-},
-"KXMIDTERMMOV-CA44D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 641
-},
-"KXMIDTERMMOV-CA45D": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-12",
+"final": true,
 "rows": 682
 },
+"KXMIDTERMMOV-CA44D": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 650
+},
+"KXMIDTERMMOV-CA45D": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 689
+},
 "KXMIDTERMMOV-CA46D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 661
+"fetched": "2026-12-12",
+"final": true,
+"rows": 669
 },
 "KXMIDTERMMOV-CA47D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 618
+"fetched": "2026-12-12",
+"final": true,
+"rows": 621
 },
 "KXMIDTERMMOV-CA48D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 552
+"fetched": "2026-12-12",
+"final": true,
+"rows": 559
 },
 "KXMIDTERMMOV-CA48R": {
 "fetched": "2026-11-07",
@@ -14815,29 +14850,29 @@
 "rows": 65
 },
 "KXMIDTERMMOV-CA49D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 625
+"fetched": "2026-12-12",
+"final": true,
+"rows": 630
 },
 "KXMIDTERMMOV-CA50D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 637
+"fetched": "2026-12-12",
+"final": true,
+"rows": 642
 },
 "KXMIDTERMMOV-CA51D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 593
+"fetched": "2026-12-12",
+"final": true,
+"rows": 597
 },
 "KXMIDTERMMOV-CA52D": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 753
+"fetched": "2026-12-12",
+"final": true,
+"rows": 764
 },
 "KXMIDTERMMOV-CAGOVD": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 822
+"fetched": "2026-12-12",
+"final": true,
+"rows": 836
 },
 "KXMIDTERMMOV-CAGOVPSHILT": {
 "fetched": "2026-10-27",
@@ -17655,269 +17690,269 @@
 "rows": 573
 },
 "KXMIDTERMVOTETURN-CA01": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 495
+"fetched": "2026-12-12",
+"final": true,
+"rows": 502
 },
 "KXMIDTERMVOTETURN-CA02": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 451
+"fetched": "2026-12-12",
+"final": true,
+"rows": 457
 },
 "KXMIDTERMVOTETURN-CA03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 425
+"fetched": "2026-12-12",
+"final": true,
+"rows": 431
 },
 "KXMIDTERMVOTETURN-CA04": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 847
+"fetched": "2026-12-12",
+"final": true,
+"rows": 858
 },
 "KXMIDTERMVOTETURN-CA05": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 388
+"fetched": "2026-12-12",
+"final": true,
+"rows": 393
 },
 "KXMIDTERMVOTETURN-CA06": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 702
+"fetched": "2026-12-12",
+"final": true,
+"rows": 713
 },
 "KXMIDTERMVOTETURN-CA07": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 532
+"fetched": "2026-12-12",
+"final": true,
+"rows": 539
 },
 "KXMIDTERMVOTETURN-CA08": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 585
+"fetched": "2026-12-12",
+"final": true,
+"rows": 594
 },
 "KXMIDTERMVOTETURN-CA09": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 403
+"fetched": "2026-12-12",
+"final": true,
+"rows": 409
 },
 "KXMIDTERMVOTETURN-CA10": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 448
+"fetched": "2026-12-12",
+"final": true,
+"rows": 455
 },
 "KXMIDTERMVOTETURN-CA11": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 1007
+"fetched": "2026-12-12",
+"final": true,
+"rows": 1025
 },
 "KXMIDTERMVOTETURN-CA12": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 697
+"fetched": "2026-12-12",
+"final": true,
+"rows": 706
 },
 "KXMIDTERMVOTETURN-CA13": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 391
-},
-"KXMIDTERMVOTETURN-CA14": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 638
-},
-"KXMIDTERMVOTETURN-CA15": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 450
-},
-"KXMIDTERMVOTETURN-CA16": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 436
-},
-"KXMIDTERMVOTETURN-CA17": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 440
-},
-"KXMIDTERMVOTETURN-CA18": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 624
-},
-"KXMIDTERMVOTETURN-CA19": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 636
-},
-"KXMIDTERMVOTETURN-CA20": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 465
-},
-"KXMIDTERMVOTETURN-CA21": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 601
-},
-"KXMIDTERMVOTETURN-CA22": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 682
-},
-"KXMIDTERMVOTETURN-CA23": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 626
-},
-"KXMIDTERMVOTETURN-CA24": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 492
-},
-"KXMIDTERMVOTETURN-CA25": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-12",
+"final": true,
 "rows": 398
 },
-"KXMIDTERMVOTETURN-CA26": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 466
+"KXMIDTERMVOTETURN-CA14": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 647
 },
-"KXMIDTERMVOTETURN-CA27": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 430
+"KXMIDTERMVOTETURN-CA15": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 456
 },
-"KXMIDTERMVOTETURN-CA28": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 465
+"KXMIDTERMVOTETURN-CA16": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 443
 },
-"KXMIDTERMVOTETURN-CA29": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 672
+"KXMIDTERMVOTETURN-CA17": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 447
 },
-"KXMIDTERMVOTETURN-CA30": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 463
+"KXMIDTERMVOTETURN-CA18": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 635
 },
-"KXMIDTERMVOTETURN-CA31": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 596
+"KXMIDTERMVOTETURN-CA19": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 646
 },
-"KXMIDTERMVOTETURN-CA32": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 467
+"KXMIDTERMVOTETURN-CA20": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 472
 },
-"KXMIDTERMVOTETURN-CA33": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 578
+"KXMIDTERMVOTETURN-CA21": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 609
 },
-"KXMIDTERMVOTETURN-CA34": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 989
+"KXMIDTERMVOTETURN-CA22": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 692
 },
-"KXMIDTERMVOTETURN-CA35": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 420
+"KXMIDTERMVOTETURN-CA23": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 636
 },
-"KXMIDTERMVOTETURN-CA36": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 488
-},
-"KXMIDTERMVOTETURN-CA37": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 703
-},
-"KXMIDTERMVOTETURN-CA38": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 634
-},
-"KXMIDTERMVOTETURN-CA39": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 572
-},
-"KXMIDTERMVOTETURN-CA40": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 684
-},
-"KXMIDTERMVOTETURN-CA41": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 446
-},
-"KXMIDTERMVOTETURN-CA42": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 884
-},
-"KXMIDTERMVOTETURN-CA43": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 585
-},
-"KXMIDTERMVOTETURN-CA44": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 411
-},
-"KXMIDTERMVOTETURN-CA45": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 520
-},
-"KXMIDTERMVOTETURN-CA46": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 423
-},
-"KXMIDTERMVOTETURN-CA47": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 494
-},
-"KXMIDTERMVOTETURN-CA48": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 901
-},
-"KXMIDTERMVOTETURN-CA49": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 479
-},
-"KXMIDTERMVOTETURN-CA50": {
-"fetched": "2026-12-11",
-"final": false,
+"KXMIDTERMVOTETURN-CA24": {
+"fetched": "2026-12-12",
+"final": true,
 "rows": 500
 },
+"KXMIDTERMVOTETURN-CA25": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 404
+},
+"KXMIDTERMVOTETURN-CA26": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 473
+},
+"KXMIDTERMVOTETURN-CA27": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 436
+},
+"KXMIDTERMVOTETURN-CA28": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 472
+},
+"KXMIDTERMVOTETURN-CA29": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 682
+},
+"KXMIDTERMVOTETURN-CA30": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 470
+},
+"KXMIDTERMVOTETURN-CA31": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 606
+},
+"KXMIDTERMVOTETURN-CA32": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 474
+},
+"KXMIDTERMVOTETURN-CA33": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 588
+},
+"KXMIDTERMVOTETURN-CA34": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 1008
+},
+"KXMIDTERMVOTETURN-CA35": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 427
+},
+"KXMIDTERMVOTETURN-CA36": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 498
+},
+"KXMIDTERMVOTETURN-CA37": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 715
+},
+"KXMIDTERMVOTETURN-CA38": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 644
+},
+"KXMIDTERMVOTETURN-CA39": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 581
+},
+"KXMIDTERMVOTETURN-CA40": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 694
+},
+"KXMIDTERMVOTETURN-CA41": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 454
+},
+"KXMIDTERMVOTETURN-CA42": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 896
+},
+"KXMIDTERMVOTETURN-CA43": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 594
+},
+"KXMIDTERMVOTETURN-CA44": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 419
+},
+"KXMIDTERMVOTETURN-CA45": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 528
+},
+"KXMIDTERMVOTETURN-CA46": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 432
+},
+"KXMIDTERMVOTETURN-CA47": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 501
+},
+"KXMIDTERMVOTETURN-CA48": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 916
+},
+"KXMIDTERMVOTETURN-CA49": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 487
+},
+"KXMIDTERMVOTETURN-CA50": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 508
+},
 "KXMIDTERMVOTETURN-CA51": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 437
+"fetched": "2026-12-12",
+"final": true,
+"rows": 444
 },
 "KXMIDTERMVOTETURN-CA52": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 433
+"fetched": "2026-12-12",
+"final": true,
+"rows": 440
 },
 "KXMIDTERMVOTETURN-CAGOV": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 1141
+"fetched": "2026-12-12",
+"final": true,
+"rows": 1152
 },
 "KXMIDTERMVOTETURN-CO01": {
 "fetched": "2026-11-29",
@@ -20405,9 +20440,9 @@
 "rows": 3
 },
 "KXMORENASEATS-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 128
+"rows": 172
 },
 "KXMOSD30-26": {
 "fetched": "2026-11-04",
@@ -20610,9 +20645,9 @@
 "rows": 123
 },
 "KXMUSKCHALLENGERS-26": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 3716
+"fetched": "2026-12-12",
+"final": true,
+"rows": 3726
 },
 "KXMUSKPRIMARY-26": {
 "fetched": "2026-11-03",
@@ -20665,9 +20700,9 @@
 "rows": 169
 },
 "KXNAYARITGOV-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 62
 },
 "KXNBPCLEAD-26OCT17": {
 "fetched": "2026-10-28",
@@ -20859,6 +20894,11 @@
 "final": true,
 "rows": 67
 },
+"KXNETANYAHURETURN-28JAN01": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 3
+},
 "KXNEUQUENGOV-27FEB14": {
 "fetched": "2026-12-11",
 "final": false,
@@ -20925,9 +20965,9 @@
 "rows": 686
 },
 "KXNEXTGERCHANCPARTY-29FEB25": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 5
+"rows": 34
 },
 "KXNEXTHUNGARYPM-26MAY01": {
 "fetched": "2026-10-27",
@@ -21570,9 +21610,9 @@
 "rows": 210
 },
 "KXNYCOPENPRIM-27NOV03": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 9
+"rows": 16
 },
 "KXNYCTURNOUT-25NOV04": {
 "fetched": "2026-10-27",
@@ -22435,14 +22475,14 @@
 "rows": 58
 },
 "KXPOPVOTEMOVD-28NOV07": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 189
+"rows": 270
 },
 "KXPOPVOTEMOVR-28NOV07": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 105
+"rows": 154
 },
 "KXPORIRUABY-26OCT16": {
 "fetched": "2026-10-28",
@@ -22545,14 +22585,14 @@
 "rows": 187
 },
 "KXPRESDEBATECOUNTD-28AUG31": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 48
+"rows": 82
 },
 "KXPRESDEBATECREATORD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 64
+"rows": 106
 },
 "KXPRESDEBATEFIRSTD-28": {
 "fetched": "2026-12-05",
@@ -22570,9 +22610,9 @@
 "rows": 31
 },
 "KXPRESDEBATETWONIGHTD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 11
+"rows": 16
 },
 "KXPRESDISTRICT-DC-28": {
 "fetched": "2026-12-07",
@@ -23655,9 +23695,9 @@
 "rows": 431
 },
 "KXQROOGOV-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 62
 },
 "KXQUEBEC-29": {
 "fetched": "2026-12-11",
@@ -23720,9 +23760,9 @@
 "rows": 218
 },
 "KXRCPDEMLEAD-26DEC31": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 70
+"rows": 122
 },
 "KXRECALLBASS-26": {
 "fetched": "2026-10-27",
@@ -24355,7 +24395,7 @@
 "rows": 261
 },
 "KXSCHOLTENROGERS-26NOV04": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
 "rows": 3
 },
@@ -24655,9 +24695,9 @@
 "rows": 56
 },
 "KXSENATEAICOMMITTEE-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 11
+"rows": 18
 },
 "KXSENATEALD-26": {
 "fetched": "2026-10-27",
@@ -24900,314 +24940,314 @@
 "rows": 508
 },
 "KXSENATENOM-ALD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 193
+"rows": 256
 },
 "KXSENATENOM-ALR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 151
-},
-"KXSENATENOM-ARD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 142
-},
-"KXSENATENOM-ARR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 136
-},
-"KXSENATENOM-AZD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 124
-},
-"KXSENATENOM-AZR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 205
-},
-"KXSENATENOM-COD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 196
-},
-"KXSENATENOM-COR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 206
-},
-"KXSENATENOM-CTD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 153
-},
-"KXSENATENOM-CTR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 189
-},
-"KXSENATENOM-FLD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 156
-},
-"KXSENATENOM-FLR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 149
-},
-"KXSENATENOM-GAD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 163
-},
-"KXSENATENOM-GAR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 224
-},
-"KXSENATENOM-HID-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 141
-},
-"KXSENATENOM-HIR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 153
-},
-"KXSENATENOM-IDD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 142
-},
-"KXSENATENOM-IDR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 189
-},
-"KXSENATENOM-ILD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 129
-},
-"KXSENATENOM-ILR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 205
-},
-"KXSENATENOM-IND-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 187
-},
-"KXSENATENOM-INR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 146
-},
-"KXSENATENOM-KSD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 200
-},
-"KXSENATENOM-KSR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 190
-},
-"KXSENATENOM-KYD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 139
-},
-"KXSENATENOM-KYR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 169
-},
-"KXSENATENOM-LAD-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
 "rows": 194
 },
-"KXSENATENOM-LAR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-ARD-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 157
+"rows": 190
 },
-"KXSENATENOM-MDD-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-ARR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 147
+"rows": 173
 },
-"KXSENATENOM-MDR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-AZD-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 206
+"rows": 156
 },
-"KXSENATENOM-MND-27": {
-"fetched": "2026-12-04",
+"KXSENATENOM-AZR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 236
+"rows": 263
 },
-"KXSENATENOM-MNR-27": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 196
-},
-"KXSENATENOM-MOD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 165
-},
-"KXSENATENOM-MOR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 141
-},
-"KXSENATENOM-NCD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 174
-},
-"KXSENATENOM-NCR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 155
-},
-"KXSENATENOM-NDD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 140
-},
-"KXSENATENOM-NDR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 152
-},
-"KXSENATENOM-NHD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 165
-},
-"KXSENATENOM-NHR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 202
-},
-"KXSENATENOM-NVD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 236
-},
-"KXSENATENOM-NVR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 160
-},
-"KXSENATENOM-NYR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 206
-},
-"KXSENATENOM-OHD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 131
-},
-"KXSENATENOM-OHR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 195
-},
-"KXSENATENOM-OKD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 198
-},
-"KXSENATENOM-OKR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 180
-},
-"KXSENATENOM-ORD-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 213
-},
-"KXSENATENOM-ORR-28": {
-"fetched": "2026-12-04",
-"final": false,
-"rows": 248
-},
-"KXSENATENOM-PAR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-COD-28": {
+"fetched": "2026-12-12",
 "final": false,
 "rows": 241
 },
-"KXSENATENOM-SCD-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-COR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 130
+"rows": 260
 },
-"KXSENATENOM-SCR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-CTD-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 178
+"rows": 196
 },
-"KXSENATENOM-SDD-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-CTR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 145
+"rows": 267
 },
-"KXSENATENOM-SDR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-FLD-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 144
+"rows": 204
 },
-"KXSENATENOM-TND-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-FLR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 171
+"rows": 192
 },
-"KXSENATENOM-TNR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-GAD-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 251
+"rows": 206
 },
-"KXSENATENOM-UTD-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-GAR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 169
+"rows": 283
 },
-"KXSENATENOM-UTR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-HID-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 193
+"rows": 176
 },
-"KXSENATENOM-VTD-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-HIR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 180
+"rows": 213
 },
-"KXSENATENOM-VTR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-IDD-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 112
+"rows": 184
 },
-"KXSENATENOM-WID-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-IDR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 240
+},
+"KXSENATENOM-ILD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 166
+},
+"KXSENATENOM-ILR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 265
+},
+"KXSENATENOM-IND-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 253
+},
+"KXSENATENOM-INR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 177
+},
+"KXSENATENOM-KSD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 268
+},
+"KXSENATENOM-KSR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 247
+},
+"KXSENATENOM-KYD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 181
+},
+"KXSENATENOM-KYR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 217
+},
+"KXSENATENOM-LAD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 248
+},
+"KXSENATENOM-LAR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 196
+},
+"KXSENATENOM-MDD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 185
+},
+"KXSENATENOM-MDR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 278
+},
+"KXSENATENOM-MND-27": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 316
+},
+"KXSENATENOM-MNR-27": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 250
+},
+"KXSENATENOM-MOD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 234
+},
+"KXSENATENOM-MOR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 177
+},
+"KXSENATENOM-NCD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 228
+},
+"KXSENATENOM-NCR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 198
+},
+"KXSENATENOM-NDD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 189
+},
+"KXSENATENOM-NDR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 195
+},
+"KXSENATENOM-NHD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 211
+},
+"KXSENATENOM-NHR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 274
+},
+"KXSENATENOM-NVD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 299
+},
+"KXSENATENOM-NVR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 210
+},
+"KXSENATENOM-NYR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 272
+},
+"KXSENATENOM-OHD-28": {
+"fetched": "2026-12-12",
 "final": false,
 "rows": 162
 },
-"KXSENATENOM-WIR-28": {
-"fetched": "2026-12-04",
+"KXSENATENOM-OHR-28": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 198
+"rows": 267
+},
+"KXSENATENOM-OKD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 261
+},
+"KXSENATENOM-OKR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 222
+},
+"KXSENATENOM-ORD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 267
+},
+"KXSENATENOM-ORR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 315
+},
+"KXSENATENOM-PAR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 286
+},
+"KXSENATENOM-SCD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 180
+},
+"KXSENATENOM-SCR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 219
+},
+"KXSENATENOM-SDD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 196
+},
+"KXSENATENOM-SDR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 180
+},
+"KXSENATENOM-TND-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 225
+},
+"KXSENATENOM-TNR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 308
+},
+"KXSENATENOM-UTD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 228
+},
+"KXSENATENOM-UTR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 243
+},
+"KXSENATENOM-VTD-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 229
+},
+"KXSENATENOM-VTR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 144
+},
+"KXSENATENOM-WID-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 207
+},
+"KXSENATENOM-WIR-28": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 252
 },
 "KXSENATENYD-28": {
 "fetched": "2026-12-11",
@@ -25315,9 +25355,9 @@
 "rows": 179
 },
 "KXSENATESEATSD-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 414
+"rows": 498
 },
 "KXSENATESEATSD-29": {
 "fetched": "2026-12-11",
@@ -25395,9 +25435,9 @@
 "rows": 89
 },
 "KXSENDEMNEITHER-27JAN03": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 32
+"rows": 36
 },
 "KXSENDEMNO3-26DEC01": {
 "fetched": "2026-12-04",
@@ -25590,9 +25630,9 @@
 "rows": 13
 },
 "KXSLPGOV-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 60
+"rows": 84
 },
 "KXSNAPELECTIONARM-28JAN01": {
 "fetched": "2026-12-08",
@@ -25605,9 +25645,9 @@
 "rows": 149
 },
 "KXSNAPELECTIONBEL-27JAN02": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 32
+"rows": 39
 },
 "KXSNAPELECTIONES-25": {
 "fetched": "2026-10-28",
@@ -25665,9 +25705,9 @@
 "rows": 262
 },
 "KXSNAPSLOVAKIA-28JAN01": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 13
+"rows": 19
 },
 "KXSNAPUK-27JAN01": {
 "fetched": "2026-12-11",
@@ -25690,59 +25730,59 @@
 "rows": 144
 },
 "KXSOSNOM-KYR-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 60
+"rows": 84
 },
 "KXSOSRACE-KY-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 37
+"rows": 49
 },
 "KXSOSRACE-LA-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXSOSRACE-MO-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXSOSRACE-MS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXSOSRACE-MT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXSOSRACE-NC-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 56
 },
 "KXSOSRACE-OR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXSOSRACE-VT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXSOSRACE-WA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 41
+"rows": 52
 },
 "KXSOSRACE-WV-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 41
+"rows": 52
 },
 "KXSOUTHSURREY-25": {
 "fetched": "2026-10-27",
@@ -25800,9 +25840,9 @@
 "rows": 64
 },
 "KXSPAINPPCOUNT-26NOV29": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 235
+"rows": 271
 },
 "KXSPAINPSOECOUNT-26NOV29": {
 "fetched": "2026-12-11",
@@ -25815,9 +25855,9 @@
 "rows": 551
 },
 "KXSPAINVOXCOUNT-26NOV29": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 240
+"rows": 277
 },
 "KXSPANBERGEROUTPERFORMRCP-25NOV04": {
 "fetched": "2026-10-27",
@@ -29369,10 +29409,15 @@
 "final": false,
 "rows": 59
 },
-"KXSTATELEGFL-27JAN26FLS039RP": {
-"fetched": "2026-12-04",
+"KXSTATELEGFL-27JAN26FLH112RP": {
+"fetched": "2026-12-12",
 "final": false,
-"rows": 19
+"rows": 8
+},
+"KXSTATELEGFL-27JAN26FLS039RP": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 30
 },
 "KXSTATELEGFL-28NOV07FLH001": {
 "fetched": "2026-12-11",
@@ -54030,24 +54075,24 @@
 "rows": 60
 },
 "KXSTATEOFFICERACE-MTSUPT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 43
+"rows": 55
 },
 "KXSTATEOFFICERACE-NCLABOR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 45
+"rows": 57
 },
 "KXSTATEOFFICERACE-NCSUPT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXSTATEOFFICERACE-WALANDS-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 43
+"rows": 55
 },
 "KXSTATESHIFTRIGHT-24": {
 "fetched": "2026-10-27",
@@ -54060,9 +54105,9 @@
 "rows": 77
 },
 "KXSTEVENSCAUCUS-27JAN": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 30
+"rows": 37
 },
 "KXSTEVENSRESCIND-26NOV04": {
 "fetched": "2026-11-02",
@@ -54160,9 +54205,9 @@
 "rows": 116
 },
 "KXSWISSFEBREF-27FEB28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 7
+"rows": 36
 },
 "KXSWISSFEDCOUNCIL-26DEC09": {
 "fetched": "2026-12-11",
@@ -54484,6 +54529,11 @@
 "final": true,
 "rows": 311
 },
+"KXTOPTAXPARTYCOMBO-30JAN": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 4
+},
 "KXTORONTOMAYOR-26OCT26": {
 "fetched": "2026-10-28",
 "final": true,
@@ -54500,64 +54550,64 @@
 "rows": 391
 },
 "KXTREASRACE-KY-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXTREASRACE-LA-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 43
+"rows": 55
 },
 "KXTREASRACE-MO-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXTREASRACE-MS-27": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXTREASRACE-NC-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXTREASRACE-ND-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 36
+"rows": 47
 },
 "KXTREASRACE-OR-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXTREASRACE-PA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 44
+"rows": 57
 },
 "KXTREASRACE-UT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 40
+"rows": 51
 },
 "KXTREASRACE-VT-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXTREASRACE-WA-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 41
+"rows": 53
 },
 "KXTREASRACE-WV-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 39
+"rows": 50
 },
 "KXTROIS-25": {
 "fetched": "2026-10-27",
@@ -55289,6 +55339,11 @@
 "final": true,
 "rows": 404
 },
+"KXUNINSUREDPARTYCOMBO-30SEP": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 8
+},
 "KXUPASSEMBLY-27MAY22": {
 "fetched": "2026-12-11",
 "final": false,
@@ -55335,9 +55390,9 @@
 "rows": 40
 },
 "KXUSSENRUN-28": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 775
+"rows": 960
 },
 "KXUSTURNOUT-MAYORLA26": {
 "fetched": "2026-11-29",
@@ -55820,14 +55875,14 @@
 "rows": 193
 },
 "KXVOTECOUNTY-GOVCA26LOSANGELESXBEC": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 574
+"fetched": "2026-12-12",
+"final": true,
+"rows": 581
 },
 "KXVOTECOUNTY-GOVCA26ORANGEXBEC": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 579
+"fetched": "2026-12-12",
+"final": true,
+"rows": 586
 },
 "KXVOTECOUNTY-GOVPARTYAZ26MARICOPAKHOB": {
 "fetched": "2026-11-24",
@@ -56075,14 +56130,14 @@
 "rows": 147
 },
 "KXVOTEFR1-FRPRES27JMEL": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 218
+"rows": 288
 },
 "KXVOTEFR1-FRPRES27MLEP": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 215
+"rows": 269
 },
 "KXVOTEFR1-FRPRES27TRIN": {
 "fetched": "2026-12-05",
@@ -56090,9 +56145,9 @@
 "rows": 90
 },
 "KXVOTEGENERAL-CAWEALTHTAX26YES": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 426
+"fetched": "2026-12-12",
+"final": true,
+"rows": 437
 },
 "KXVOTEGENERAL-GOVAK-26BWIL": {
 "fetched": "2026-11-24",
@@ -56145,14 +56200,14 @@
 "rows": 526
 },
 "KXVOTEGENERAL-GOVPARTYCA-26SHIL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 637
+"fetched": "2026-12-12",
+"final": true,
+"rows": 647
 },
 "KXVOTEGENERAL-GOVPARTYCA-26XBEC": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 607
+"fetched": "2026-12-12",
+"final": true,
+"rows": 615
 },
 "KXVOTEGENERAL-GOVPARTYCO-26PWEI": {
 "fetched": "2026-11-29",
@@ -56490,104 +56545,104 @@
 "rows": 486
 },
 "KXVOTEGENERAL-HOUSECA13-26AGRA": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 554
+"fetched": "2026-12-12",
+"final": true,
+"rows": 560
 },
 "KXVOTEGENERAL-HOUSECA13-26KLIN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 586
-},
-"KXVOTEGENERAL-HOUSECA21-26JCOS": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 513
-},
-"KXVOTEGENERAL-HOUSECA21-26KKIR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 494
-},
-"KXVOTEGENERAL-HOUSECA22-26DVAL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 547
-},
-"KXVOTEGENERAL-HOUSECA22-26RVIL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 518
-},
-"KXVOTEGENERAL-HOUSECA27-26GWHI": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 514
-},
-"KXVOTEGENERAL-HOUSECA27-26JGIB": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 510
-},
-"KXVOTEGENERAL-HOUSECA3-26ABER": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-12",
+"final": true,
 "rows": 596
 },
-"KXVOTEGENERAL-HOUSECA3-26RTUC": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 575
+"KXVOTEGENERAL-HOUSECA21-26JCOS": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 519
 },
-"KXVOTEGENERAL-HOUSECA41-26LSAN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 572
-},
-"KXVOTEGENERAL-HOUSECA41-26MCLE": {
-"fetched": "2026-12-11",
-"final": false,
+"KXVOTEGENERAL-HOUSECA21-26KKIR": {
+"fetched": "2026-12-12",
+"final": true,
 "rows": 497
 },
+"KXVOTEGENERAL-HOUSECA22-26DVAL": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 555
+},
+"KXVOTEGENERAL-HOUSECA22-26RVIL": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 527
+},
+"KXVOTEGENERAL-HOUSECA27-26GWHI": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 519
+},
+"KXVOTEGENERAL-HOUSECA27-26JGIB": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 515
+},
+"KXVOTEGENERAL-HOUSECA3-26ABER": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 604
+},
+"KXVOTEGENERAL-HOUSECA3-26RTUC": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 582
+},
+"KXVOTEGENERAL-HOUSECA41-26LSAN": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 579
+},
+"KXVOTEGENERAL-HOUSECA41-26MCLE": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 501
+},
 "KXVOTEGENERAL-HOUSECA45-26CVO": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 551
+"fetched": "2026-12-12",
+"final": true,
+"rows": 559
 },
 "KXVOTEGENERAL-HOUSECA45-26DTRA": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 548
+"fetched": "2026-12-12",
+"final": true,
+"rows": 554
 },
 "KXVOTEGENERAL-HOUSECA47-26DMIN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 460
+"fetched": "2026-12-12",
+"final": true,
+"rows": 462
 },
 "KXVOTEGENERAL-HOUSECA47-26JROU": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 511
+"fetched": "2026-12-12",
+"final": true,
+"rows": 518
 },
 "KXVOTEGENERAL-HOUSECA49-26AKUR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 458
+"fetched": "2026-12-12",
+"final": true,
+"rows": 462
 },
 "KXVOTEGENERAL-HOUSECA49-26MLEV": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 466
+"fetched": "2026-12-12",
+"final": true,
+"rows": 468
 },
 "KXVOTEGENERAL-HOUSECA9-26JHAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 503
+"fetched": "2026-12-12",
+"final": true,
+"rows": 509
 },
 "KXVOTEGENERAL-HOUSECA9-26JMCB": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 513
+"fetched": "2026-12-12",
+"final": true,
+"rows": 516
 },
 "KXVOTEGENERAL-HOUSECO3-26CBRO": {
 "fetched": "2026-11-29",
@@ -57115,14 +57170,14 @@
 "rows": 489
 },
 "KXVOTEGENERAL-KXCA11PERSON-26CCHA": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 457
+"fetched": "2026-12-12",
+"final": true,
+"rows": 467
 },
 "KXVOTEGENERAL-KXCA11PERSON-26SWIE": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 442
+"fetched": "2026-12-12",
+"final": true,
+"rows": 451
 },
 "KXVOTEGENERAL-KXHOUSEIN7-26ACAR": {
 "fetched": "2026-12-03",
@@ -57310,334 +57365,334 @@
 "rows": 484
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA01-26JGAL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 496
+"fetched": "2026-12-12",
+"final": true,
+"rows": 501
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA01-26MMCG": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 494
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA02-26JHUF": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 424
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA02-26RLIT": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 442
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA05-26MMAS": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 492
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA05-26TMCC": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 490
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA06-26KKIL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 534
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA06-26RPAN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 537
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA08-26JGAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 514
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA08-26RREC": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 507
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA10-26JFRE": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 486
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA10-26MDES": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 481
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA15-26CHOE": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 487
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA15-26KMUL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 480
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA16-26PSOU": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 500
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA16-26SLIC": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-12",
+"final": true,
 "rows": 497
 },
+"KXVOTEGENERAL-KXHOUSERACE-CA02-26JHUF": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 427
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA02-26RLIT": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 445
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA05-26MMAS": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 497
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA05-26TMCC": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 493
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA06-26KKIL": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 540
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA06-26RPAN": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 542
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA08-26JGAR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 519
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA08-26RREC": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 511
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA10-26JFRE": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 491
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA10-26MDES": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 484
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA15-26CHOE": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 490
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA15-26KMUL": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 484
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA16-26PSOU": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 504
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA16-26SLIC": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 501
+},
 "KXVOTEGENERAL-KXHOUSERACE-CA17-26RKHA": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 515
+"fetched": "2026-12-12",
+"final": true,
+"rows": 524
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA17-26RTAN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 506
+"fetched": "2026-12-12",
+"final": true,
+"rows": 512
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA18-26SLEW": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 456
+"fetched": "2026-12-12",
+"final": true,
+"rows": 458
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA18-26ZLOF": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 468
+"fetched": "2026-12-12",
+"final": true,
+"rows": 473
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA19-26JPAN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 448
+"fetched": "2026-12-12",
+"final": true,
+"rows": 452
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA19-26PVER": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 447
+"fetched": "2026-12-12",
+"final": true,
+"rows": 452
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA20-26SSCO": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 536
+"fetched": "2026-12-12",
+"final": true,
+"rows": 541
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA20-26VFON": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 539
+"fetched": "2026-12-12",
+"final": true,
+"rows": 545
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA23-26JOBE": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 488
+"fetched": "2026-12-12",
+"final": true,
+"rows": 496
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA23-26THOD": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 485
+"fetched": "2026-12-12",
+"final": true,
+"rows": 493
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA24-26BSMI": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 687
+"fetched": "2026-12-12",
+"final": true,
+"rows": 698
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA24-26SCAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 635
+"fetched": "2026-12-12",
+"final": true,
+"rows": 644
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA25-26JMAL": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-12",
+"final": true,
 "rows": 436
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA25-26RRUI": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 424
+"fetched": "2026-12-12",
+"final": true,
+"rows": 430
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA26-26JIRW": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 519
+"fetched": "2026-12-12",
+"final": true,
+"rows": 522
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA26-26SGAL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 527
+"fetched": "2026-12-12",
+"final": true,
+"rows": 532
 },
 "KXVOTEGENERAL-KXHOUSERACE-CA28-26AVER": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 499
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA28-26JCHU": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 497
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA30-26LFRI": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 504
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA30-26SMEY": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-12",
+"final": true,
 "rows": 505
 },
-"KXVOTEGENERAL-KXHOUSERACE-CA31-26ECHI": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 500
+"KXVOTEGENERAL-KXHOUSERACE-CA28-26JCHU": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 501
 },
-"KXVOTEGENERAL-KXHOUSERACE-CA31-26GCIS": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 503
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA32-26BSHE": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 494
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA32-26LTHO": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 484
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA33-26PAGU": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 543
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA33-26SVAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 527
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA35-26MCAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 493
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA35-26NTOR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 522
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA36-26HBRI": {
-"fetched": "2026-12-11",
-"final": false,
+"KXVOTEGENERAL-KXHOUSERACE-CA30-26LFRI": {
+"fetched": "2026-12-12",
+"final": true,
 "rows": 510
 },
-"KXVOTEGENERAL-KXHOUSERACE-CA36-26TLIE": {
-"fetched": "2026-12-11",
-"final": false,
+"KXVOTEGENERAL-KXHOUSERACE-CA30-26SMEY": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 508
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA31-26ECHI": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 503
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA31-26GCIS": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 508
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA32-26BSHE": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 498
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA32-26LTHO": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 488
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA33-26PAGU": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 552
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA33-26SVAR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 532
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA35-26MCAR": {
+"fetched": "2026-12-12",
+"final": true,
 "rows": 495
 },
-"KXVOTEGENERAL-KXHOUSERACE-CA38-26HSOL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 522
+"KXVOTEGENERAL-KXHOUSERACE-CA35-26NTOR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 530
 },
-"KXVOTEGENERAL-KXHOUSERACE-CA38-26PCAS": {
-"fetched": "2026-12-11",
-"final": false,
+"KXVOTEGENERAL-KXHOUSERACE-CA36-26HBRI": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 515
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA36-26TLIE": {
+"fetched": "2026-12-12",
+"final": true,
 "rows": 499
 },
+"KXVOTEGENERAL-KXHOUSERACE-CA38-26HSOL": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 528
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA38-26PCAS": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 502
+},
 "KXVOTEGENERAL-KXHOUSERACE-CA39-26MTAK": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 491
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA39-26SMAN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 468
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA42-26BBUR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 490
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA42-26RGAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 493
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA43-26CMOR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 520
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA43-26MWAT": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 520
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA44-26GANG": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-12",
+"final": true,
 "rows": 496
 },
-"KXVOTEGENERAL-KXHOUSERACE-CA44-26NBAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 504
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA46-26DPAN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 446
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA46-26LCOR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 466
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA48-26JDES": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 527
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA48-26MWIL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 580
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA50-26SCOH": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 454
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA50-26SPET": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 454
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA51-26RCAB": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 545
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA51-26SJAC": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 534
-},
-"KXVOTEGENERAL-KXHOUSERACE-CA52-26JBEL": {
-"fetched": "2026-12-11",
-"final": false,
+"KXVOTEGENERAL-KXHOUSERACE-CA39-26SMAN": {
+"fetched": "2026-12-12",
+"final": true,
 "rows": 472
 },
+"KXVOTEGENERAL-KXHOUSERACE-CA42-26BBUR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 500
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA42-26RGAR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 501
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA43-26CMOR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 523
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA43-26MWAT": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 526
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA44-26GANG": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 497
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA44-26NBAR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 511
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA46-26DPAN": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 447
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA46-26LCOR": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 472
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA48-26JDES": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 535
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA48-26MWIL": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 589
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA50-26SCOH": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 458
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA50-26SPET": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 456
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA51-26RCAB": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 550
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA51-26SJAC": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 540
+},
+"KXVOTEGENERAL-KXHOUSERACE-CA52-26JBEL": {
+"fetched": "2026-12-12",
+"final": true,
+"rows": 479
+},
 "KXVOTEGENERAL-KXHOUSERACE-CA52-26JVAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 516
+"fetched": "2026-12-12",
+"final": true,
+"rows": 522
 },
 "KXVOTEGENERAL-KXHOUSERACE-CO01-26CHUM": {
 "fetched": "2026-11-29",
@@ -61305,14 +61360,14 @@
 "rows": 384
 },
 "KXVOTEJEFFRIES-27FEB01": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 173
+"rows": 254
 },
 "KXVOTEMEX-27JUN06MOR": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 157
+"rows": 230
 },
 "KXVOTEMV-26SEP20AFD": {
 "fetched": "2026-10-27",
@@ -62414,6 +62469,11 @@
 "final": true,
 "rows": 217
 },
+"KXWISCOGOP-27FEB17": {
+"fetched": "2026-12-12",
+"final": false,
+"rows": 1
+},
 "KXWISCOTUS-25": {
 "fetched": "2026-10-27",
 "final": true,
@@ -62525,9 +62585,9 @@
 "rows": 50
 },
 "KXZACATECASGOV-27JUN06": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "final": false,
-"rows": 45
+"rows": 63
 },
 "KXZAMBIAASSEMBLY-26": {
 "fetched": "2026-10-27",
