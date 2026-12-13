@@ -1315,9 +1315,9 @@
 "rows": 442
 },
 "KXANCHORAGEMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 2
+"rows": 15
 },
 "KXANDORRAPARLI-27MAY09": {
 "fetched": "2026-12-11",
@@ -1940,9 +1940,9 @@
 "rows": 1316
 },
 "KXBALANCEPOWERCOMBO-29FEB": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXBALEARIC-27MAY23": {
 "fetched": "2026-12-11",
@@ -3445,9 +3445,9 @@
 "rows": 82
 },
 "KXCHARLOTTEMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 8
+"rows": 64
 },
 "KXCHENNAICORP-27FEB28": {
 "fetched": "2026-12-11",
@@ -3515,14 +3515,14 @@
 "rows": 38
 },
 "KXCHIMAYORADVANCE-27MAR17": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 187
+"rows": 286
 },
 "KXCHINACOMMITTEE-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 22
+"rows": 27
 },
 "KXCHRISTAYLORCOUNTIES-26": {
 "fetched": "2026-10-27",
@@ -3960,9 +3960,9 @@
 "rows": 30
 },
 "KXDALLASMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 10
+"rows": 80
 },
 "KXDARKHORSENOMD-28": {
 "fetched": "2026-12-11",
@@ -3990,9 +3990,9 @@
 "rows": 217
 },
 "KXDCATLARGE-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 7
+"rows": 49
 },
 "KXDCCONPARTYCOMBO-30MAR": {
 "fetched": "2026-12-12",
@@ -4335,9 +4335,9 @@
 "rows": 17
 },
 "KXDPRESDELEGATE-28SC": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 125
+"rows": 228
 },
 "KXDPRESDELEGATE-28US100": {
 "fetched": "2026-12-07",
@@ -5045,9 +5045,9 @@
 "rows": 260
 },
 "KXESTONIAPM-27MAR07": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 115
+"rows": 166
 },
 "KXESTPRES-27JAN01": {
 "fetched": "2026-10-27",
@@ -5195,9 +5195,9 @@
 "rows": 208
 },
 "KXFIJIPARLI-27FEB06": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 6
+"rows": 45
 },
 "KXFIJIPM-27FEB06": {
 "fetched": "2026-12-11",
@@ -5215,9 +5215,9 @@
 "rows": 1760
 },
 "KXFINLANDPM-27APR18": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 101
+"rows": 143
 },
 "KXFIRSTENDORSENOMD-28": {
 "fetched": "2026-12-11",
@@ -5575,9 +5575,9 @@
 "rows": 76
 },
 "KXFORTWORTHMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 9
+"rows": 72
 },
 "KXFOURSTATESEN-26NOV03": {
 "fetched": "2026-11-18",
@@ -5905,9 +5905,9 @@
 "rows": 439
 },
 "KXGDPPARTYCOMBO-30MAR": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 265
+"rows": 337
 },
 "KXGENERALCOUNTY-GOVPARTYAZ-26": {
 "fetched": "2026-11-24",
@@ -7180,9 +7180,9 @@
 "rows": 105
 },
 "KXHOUSEAICOMMITTEE-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 24
+"rows": 30
 },
 "KXHOUSEDEMLEADER-28": {
 "fetched": "2026-12-11",
@@ -11400,9 +11400,9 @@
 "rows": 464
 },
 "KXHOUSTONMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 4
+"rows": 31
 },
 "KXHSINCHUCITYMAYOR-26NOV28": {
 "fetched": "2026-11-30",
@@ -12210,9 +12210,9 @@
 "rows": 211
 },
 "KXKANSASCITYMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 4
+"rows": 32
 },
 "KXKAOHSIUNGMAYOR-26NOV28": {
 "fetched": "2026-11-30",
@@ -12345,9 +12345,9 @@
 "rows": 79
 },
 "KXKOREATERMREF-28JAN01": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 12
+"rows": 19
 },
 "KXKOSOVOPARLI-26JUN07": {
 "fetched": "2026-10-27",
@@ -13190,9 +13190,9 @@
 "rows": 172
 },
 "KXLAGOVADVANCE-27OCT09": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 87
+"rows": 164
 },
 "KXLAGOVRUN-27": {
 "fetched": "2026-12-11",
@@ -13215,9 +13215,9 @@
 "rows": 93
 },
 "KXLALTGOVADVANCE-27OCT09": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 15
+"rows": 29
 },
 "KXLAMAYOR1R-26": {
 "fetched": "2026-10-27",
@@ -13765,9 +13765,9 @@
 "rows": 1796
 },
 "KXMADISONMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 6
+"rows": 48
 },
 "KXMADRID2ND-27MAY23-2": {
 "fetched": "2026-12-11",
@@ -14260,9 +14260,9 @@
 "rows": 102
 },
 "KXMEMPHISMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 6
+"rows": 48
 },
 "KXMENDESVOTE-26JAN18": {
 "fetched": "2026-10-27",
@@ -21995,9 +21995,9 @@
 "rows": 5
 },
 "KXORLANDOMAYOR-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 4
+"rows": 31
 },
 "KXORPRIMARY-01D26": {
 "fetched": "2026-10-27",
@@ -22055,9 +22055,9 @@
 "rows": 33
 },
 "KXOSAKAGOV-27APR11": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 4
+"rows": 15
 },
 "KXOSAKAWARDSREF-28JAN01": {
 "fetched": "2026-12-08",
@@ -22065,9 +22065,9 @@
 "rows": 2
 },
 "KXOSCECHAIR-27JAN01": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 8
+"rows": 56
 },
 "KXOSHAWAMAYOR-26OCT26": {
 "fetched": "2026-10-28",
@@ -22275,9 +22275,9 @@
 "rows": 179
 },
 "KXPAYROLLSPARTYCOMBO-30SEP": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 150
+"rows": 208
 },
 "KXPCTVOTECUOR1-25": {
 "fetched": "2026-10-27",
@@ -22595,14 +22595,14 @@
 "rows": 106
 },
 "KXPRESDEBATEFIRSTD-28": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 162
+"rows": 206
 },
 "KXPRESDEBATEFIRSTR-28": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 167
+"rows": 215
 },
 "KXPRESDEBATEPARTNERD-27": {
 "fetched": "2026-12-07",
@@ -23035,29 +23035,29 @@
 "rows": 46
 },
 "KXPRESWINNERGEN-28": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 18
+"rows": 30
 },
 "KXPRESWINNERLGBTQ-28": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 8
+"rows": 10
 },
 "KXPRESWINNERRACE-28": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 31
+"rows": 50
 },
 "KXPRESWINNERREGION-28": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 36
+"rows": 59
 },
 "KXPRESWINNERWOMAN-28": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 8
+"rows": 15
 },
 "KXPRIMARYCOUNTY-CAGOVPRIMARY1ST26JUN021ST": {
 "fetched": "2026-10-27",
@@ -23970,9 +23970,9 @@
 "rows": 16
 },
 "KXRPRESDELEGATE-28IA": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 101
+"rows": 192
 },
 "KXRPRESDELEGATE-28US100": {
 "fetched": "2026-12-07",
@@ -24285,9 +24285,9 @@
 "rows": 373
 },
 "KXSADIQKHANRUN-28APR05": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 15
+"rows": 22
 },
 "KXSAGAGOV-26DEC20": {
 "fetched": "2026-12-07",
@@ -25810,9 +25810,9 @@
 "rows": 182
 },
 "KXSPAINCOMBO-28AUG": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXSPAINFACOUNT-26NOV29": {
 "fetched": "2026-12-11",
@@ -54910,9 +54910,9 @@
 "rows": 1268
 },
 "KXTXPOWERFREEZE-27": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 23
+"rows": 29
 },
 "KXTXPRIMARY-01D26": {
 "fetched": "2026-10-27",
@@ -55290,9 +55290,9 @@
 "rows": 111
 },
 "KXU3PARTYCOMBO-30SEP": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 120
+"rows": 168
 },
 "KXUKBYELECTION-27": {
 "fetched": "2026-10-27",
@@ -56125,9 +56125,9 @@
 "rows": 1682
 },
 "KXVOTEFR1-FRPRES27DLIS": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 147
+"rows": 217
 },
 "KXVOTEFR1-FRPRES27JMEL": {
 "fetched": "2026-12-12",
@@ -56140,9 +56140,9 @@
 "rows": 269
 },
 "KXVOTEFR1-FRPRES27TRIN": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "final": false,
-"rows": 90
+"rows": 126
 },
 "KXVOTEGENERAL-CAWEALTHTAX26YES": {
 "fetched": "2026-12-12",
