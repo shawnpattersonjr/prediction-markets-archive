@@ -1210,14 +1210,14 @@
 "rows": 478
 },
 "KXAKSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 37
+"rows": 51
 },
 "KXAKSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 47
 },
 "KXAKWAIBOMGOV-27FEB06": {
 "fetched": "2026-12-11",
@@ -1233,6 +1233,11 @@
 "fetched": "2026-10-27",
 "final": true,
 "rows": 371
+},
+"KXALBANIAPRES-27JUL24": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 5
 },
 "KXALBERTAGENERAL-27OCT18": {
 "fetched": "2026-12-11",
@@ -1290,14 +1295,14 @@
 "rows": 107
 },
 "KXALSTATELEG-30HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXALSTATELEG-30SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXALSUPREME8-26NOV03": {
 "fetched": "2026-11-04",
@@ -1550,14 +1555,14 @@
 "rows": 41
 },
 "KXARSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXARSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXASIALEADEROUT-35": {
 "fetched": "2026-10-27",
@@ -1890,14 +1895,14 @@
 "rows": 28
 },
 "KXAZSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXAZSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXAZSUPERINTENDENT-26NOV03": {
 "fetched": "2026-11-06",
@@ -3380,14 +3385,14 @@
 "rows": 359
 },
 "KXCASTATELEG-28ASM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXCASTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXCASUPT-26NOV03": {
 "fetched": "2026-11-09",
@@ -3465,9 +3470,9 @@
 "rows": 2770
 },
 "KXCHICAGOMAYOR1R-27": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 103
 },
 "KXCHICOUTIMI-25": {
 "fetched": "2026-10-28",
@@ -3480,9 +3485,9 @@
 "rows": 141
 },
 "KXCHIJOHNSONBALLOT-27FEB23": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 16
+"rows": 23
 },
 "KXCHILE1ROUND-25": {
 "fetched": "2026-10-27",
@@ -3510,9 +3515,9 @@
 "rows": 56
 },
 "KXCHIMAYOR1RMOV-27FEB23": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 70
 },
 "KXCHIMAYORADVANCE-27MAR17": {
 "fetched": "2026-12-13",
@@ -3615,14 +3620,14 @@
 "rows": 4615
 },
 "KXCLOSESTHOUSE-27JAN03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 2769
+"fetched": "2026-12-15",
+"final": true,
+"rows": 2806
 },
 "KXCLOSESTSENATE-27JAN03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 4888
+"fetched": "2026-12-15",
+"final": true,
+"rows": 4895
 },
 "KXCLOVERDALE-25": {
 "fetched": "2026-10-28",
@@ -3815,14 +3820,14 @@
 "rows": 45
 },
 "KXCOSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXCOSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXCPCSIZE-27FEB01": {
 "fetched": "2026-12-11",
@@ -3895,14 +3900,14 @@
 "rows": 144
 },
 "KXCTSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXCTSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXCUAUHTEMOCMAYOR-27JUN06": {
 "fetched": "2026-12-11",
@@ -3928,6 +3933,11 @@
 "fetched": "2026-10-27",
 "final": true,
 "rows": 354
+},
+"KXCYPRUSPRES-28FEB13": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 7
 },
 "KXCZECHCOALITION-27JAN01": {
 "fetched": "2026-10-27",
@@ -4050,9 +4060,9 @@
 "rows": 748
 },
 "KXDEEPSOUTHDEMHOUSE-26NOV03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 127
+"fetched": "2026-12-15",
+"final": true,
+"rows": 143
 },
 "KXDELTAMAYOR-26OCT17": {
 "fetched": "2026-10-27",
@@ -4225,14 +4235,14 @@
 "rows": 404
 },
 "KXDESTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXDESTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXDFGOV-26OCT25": {
 "fetched": "2026-10-28",
@@ -4255,9 +4265,9 @@
 "rows": 35
 },
 "KXDHOUSEWON-26NOV03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 633
+"fetched": "2026-12-15",
+"final": true,
+"rows": 635
 },
 "KXDIESELEXPORTBAN-26": {
 "fetched": "2026-11-03",
@@ -4315,24 +4325,24 @@
 "rows": 1323
 },
 "KXDOMINICAPARLI-26DEC16": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 15
+"rows": 30
 },
 "KXDPRESDELCOUNT-28AOC": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 60
 },
 "KXDPRESDELCOUNT-28NEWSOM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 16
+"rows": 40
 },
 "KXDPRESDELCOUNT-28OSSOFF": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 17
+"rows": 67
 },
 "KXDPRESDELEGATE-28SC": {
 "fetched": "2026-12-13",
@@ -4340,9 +4350,9 @@
 "rows": 228
 },
 "KXDPRESDELEGATE-28US100": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 31
+"rows": 88
 },
 "KXDPRESFRACTURED-28AUG31": {
 "fetched": "2026-12-11",
@@ -4350,204 +4360,204 @@
 "rows": 32
 },
 "KXDPRESPRIMARY-28AK": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 388
+"rows": 507
 },
 "KXDPRESPRIMARY-28AL": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 507
 },
 "KXDPRESPRIMARY-28AR": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 504
 },
 "KXDPRESPRIMARY-28AZ": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 387
+"rows": 508
 },
 "KXDPRESPRIMARY-28CA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 390
+"rows": 507
 },
 "KXDPRESPRIMARY-28CO": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 506
 },
 "KXDPRESPRIMARY-28CT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 507
 },
 "KXDPRESPRIMARY-28DC": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 506
 },
 "KXDPRESPRIMARY-28DE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 506
 },
 "KXDPRESPRIMARY-28FL": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 506
 },
 "KXDPRESPRIMARY-28GA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 392
+"rows": 512
 },
 "KXDPRESPRIMARY-28HI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 391
+"rows": 506
 },
 "KXDPRESPRIMARY-28IA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 391
+"rows": 508
 },
 "KXDPRESPRIMARY-28ID": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 506
 },
 "KXDPRESPRIMARY-28IL": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 387
+"rows": 505
 },
 "KXDPRESPRIMARY-28IN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 391
+"rows": 511
 },
 "KXDPRESPRIMARY-28KS": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 387
+"rows": 507
 },
 "KXDPRESPRIMARY-28KY": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 391
+"rows": 509
 },
 "KXDPRESPRIMARY-28LA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 387
+"rows": 506
 },
 "KXDPRESPRIMARY-28MA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 388
+"rows": 507
 },
 "KXDPRESPRIMARY-28MD": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 508
 },
 "KXDPRESPRIMARY-28ME": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 388
+"rows": 507
 },
 "KXDPRESPRIMARY-28MI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 405
+"rows": 532
 },
 "KXDPRESPRIMARY-28MN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 388
+"rows": 508
 },
 "KXDPRESPRIMARY-28MO": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 504
 },
 "KXDPRESPRIMARY-28MS": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 388
+"rows": 507
 },
 "KXDPRESPRIMARY-28MT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 505
 },
 "KXDPRESPRIMARY-28NC": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 387
+"rows": 506
 },
 "KXDPRESPRIMARY-28ND": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 385
+"rows": 502
 },
 "KXDPRESPRIMARY-28NE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 505
 },
 "KXDPRESPRIMARY-28NH": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 390
+"rows": 509
 },
 "KXDPRESPRIMARY-28NJ": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 507
 },
 "KXDPRESPRIMARY-28NM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 391
+"rows": 508
 },
 "KXDPRESPRIMARY-28NV": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 394
+"rows": 511
 },
 "KXDPRESPRIMARY-28NY": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 508
 },
 "KXDPRESPRIMARY-28OH": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 390
+"rows": 510
 },
 "KXDPRESPRIMARY-28OK": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 388
+"rows": 508
 },
 "KXDPRESPRIMARY-28OR": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 505
 },
 "KXDPRESPRIMARY-28PA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 385
+"rows": 504
 },
 "KXDPRESPRIMARY-28RI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 385
+"rows": 504
 },
 "KXDPRESPRIMARY-28SC": {
 "fetched": "2026-12-11",
@@ -4555,54 +4565,54 @@
 "rows": 1731
 },
 "KXDPRESPRIMARY-28SD": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 504
 },
 "KXDPRESPRIMARY-28TN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 388
+"rows": 506
 },
 "KXDPRESPRIMARY-28TX": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 389
+"rows": 506
 },
 "KXDPRESPRIMARY-28UT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 387
+"rows": 506
 },
 "KXDPRESPRIMARY-28VA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 391
+"rows": 509
 },
 "KXDPRESPRIMARY-28VT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 383
+"rows": 502
 },
 "KXDPRESPRIMARY-28WA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 505
 },
 "KXDPRESPRIMARY-28WI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 506
 },
 "KXDPRESPRIMARY-28WV": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 386
+"rows": 505
 },
 "KXDPRESPRIMARY-28WY": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 385
+"rows": 504
 },
 "KXDPRESPRIMWIN-28ANY": {
 "fetched": "2026-12-11",
@@ -5545,14 +5555,14 @@
 "rows": 155
 },
 "KXFLSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXFLSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXFORMALNOMGABBARD-25": {
 "fetched": "2026-10-27",
@@ -5619,10 +5629,20 @@
 "final": false,
 "rows": 479
 },
+"KXFRPRES1R2NDVOTE-27MAY01": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 8
+},
 "KXFRPRES1R3RD-27-3": {
 "fetched": "2026-12-11",
 "final": false,
 "rows": 625
+},
+"KXFRPRES1RDEPTMAJ-27MAY01": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 4
 },
 "KXFRPRES1RREGIONS-27-1": {
 "fetched": "2026-12-12",
@@ -5890,14 +5910,14 @@
 "rows": 775
 },
 "KXGASTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXGASTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 47
 },
 "KXGAVOTECHARGE": {
 "fetched": "2026-12-11",
@@ -6460,9 +6480,9 @@
 "rows": 3450
 },
 "KXGOVFORMNZ-27MAR": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 69
+"rows": 105
 },
 "KXGOVGANOMD-26": {
 "fetched": "2026-10-27",
@@ -6745,9 +6765,9 @@
 "rows": 562
 },
 "KXGOVRACE-NH-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 67
 },
 "KXGOVRACE-NJ-29": {
 "fetched": "2026-12-11",
@@ -7075,14 +7095,14 @@
 "rows": 70
 },
 "KXHISTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXHISTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXHISTORICPACTSEATS-26MAR08": {
 "fetched": "2026-10-28",
@@ -7250,9 +7270,9 @@
 "rows": 396
 },
 "KXHOUSERACE-AKAL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 79
 },
 "KXHOUSERACE-AL01-26": {
 "fetched": "2026-11-04",
@@ -7260,9 +7280,9 @@
 "rows": 381
 },
 "KXHOUSERACE-AL01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 30
+"rows": 37
 },
 "KXHOUSERACE-AL02-26": {
 "fetched": "2026-11-04",
@@ -7270,9 +7290,9 @@
 "rows": 515
 },
 "KXHOUSERACE-AL02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-AL03-26": {
 "fetched": "2026-11-04",
@@ -7280,9 +7300,9 @@
 "rows": 421
 },
 "KXHOUSERACE-AL03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-AL04-26": {
 "fetched": "2026-11-04",
@@ -7290,9 +7310,9 @@
 "rows": 400
 },
 "KXHOUSERACE-AL04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-AL05-26": {
 "fetched": "2026-11-04",
@@ -7300,9 +7320,9 @@
 "rows": 420
 },
 "KXHOUSERACE-AL05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 50
+"rows": 64
 },
 "KXHOUSERACE-AL06-26": {
 "fetched": "2026-11-04",
@@ -7310,9 +7330,9 @@
 "rows": 436
 },
 "KXHOUSERACE-AL06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-AL07-26": {
 "fetched": "2026-11-04",
@@ -7320,9 +7340,9 @@
 "rows": 406
 },
 "KXHOUSERACE-AL07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-AR01-26": {
 "fetched": "2026-11-04",
@@ -7330,9 +7350,9 @@
 "rows": 392
 },
 "KXHOUSERACE-AR01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 61
 },
 "KXHOUSERACE-AR02-26": {
 "fetched": "2026-11-05",
@@ -7340,9 +7360,9 @@
 "rows": 435
 },
 "KXHOUSERACE-AR02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXHOUSERACE-AR03-26": {
 "fetched": "2026-11-04",
@@ -7350,9 +7370,9 @@
 "rows": 389
 },
 "KXHOUSERACE-AR03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 79
 },
 "KXHOUSERACE-AR04-26": {
 "fetched": "2026-11-04",
@@ -7360,19 +7380,19 @@
 "rows": 429
 },
 "KXHOUSERACE-AR04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-AZ01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 73
 },
 "KXHOUSERACE-AZ02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 72
 },
 "KXHOUSERACE-AZ03-26": {
 "fetched": "2026-11-04",
@@ -7380,9 +7400,9 @@
 "rows": 313
 },
 "KXHOUSERACE-AZ03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-AZ04-26": {
 "fetched": "2026-11-04",
@@ -7390,9 +7410,9 @@
 "rows": 440
 },
 "KXHOUSERACE-AZ04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-AZ05-26": {
 "fetched": "2026-11-07",
@@ -7400,14 +7420,14 @@
 "rows": 498
 },
 "KXHOUSERACE-AZ05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 75
 },
 "KXHOUSERACE-AZ06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 72
 },
 "KXHOUSERACE-AZ07-26": {
 "fetched": "2026-11-04",
@@ -7415,9 +7435,9 @@
 "rows": 343
 },
 "KXHOUSERACE-AZ07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-AZ08-26": {
 "fetched": "2026-11-07",
@@ -7425,9 +7445,9 @@
 "rows": 450
 },
 "KXHOUSERACE-AZ08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 61
+"rows": 76
 },
 "KXHOUSERACE-AZ09-26": {
 "fetched": "2026-11-04",
@@ -7435,9 +7455,9 @@
 "rows": 344
 },
 "KXHOUSERACE-AZ09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 78
 },
 "KXHOUSERACE-CA01-26": {
 "fetched": "2026-11-04",
@@ -7445,9 +7465,9 @@
 "rows": 317
 },
 "KXHOUSERACE-CA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 61
 },
 "KXHOUSERACE-CA02-26": {
 "fetched": "2026-11-04",
@@ -7455,14 +7475,14 @@
 "rows": 324
 },
 "KXHOUSERACE-CA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 70
 },
 "KXHOUSERACE-CA04-26": {
 "fetched": "2026-10-28",
@@ -7470,9 +7490,9 @@
 "rows": 179
 },
 "KXHOUSERACE-CA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA05-26": {
 "fetched": "2026-11-04",
@@ -7480,9 +7500,9 @@
 "rows": 391
 },
 "KXHOUSERACE-CA05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA06-26": {
 "fetched": "2026-11-04",
@@ -7490,9 +7510,9 @@
 "rows": 579
 },
 "KXHOUSERACE-CA06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA07-26": {
 "fetched": "2026-10-28",
@@ -7500,9 +7520,9 @@
 "rows": 146
 },
 "KXHOUSERACE-CA07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA08-26": {
 "fetched": "2026-11-04",
@@ -7510,14 +7530,14 @@
 "rows": 330
 },
 "KXHOUSERACE-CA08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA10-26": {
 "fetched": "2026-11-04",
@@ -7525,9 +7545,9 @@
 "rows": 339
 },
 "KXHOUSERACE-CA10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA11-26": {
 "fetched": "2026-10-27",
@@ -7535,9 +7555,9 @@
 "rows": 183
 },
 "KXHOUSERACE-CA11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA12-26": {
 "fetched": "2026-10-27",
@@ -7545,14 +7565,14 @@
 "rows": 127
 },
 "KXHOUSERACE-CA12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-CA14-26": {
 "fetched": "2026-10-28",
@@ -7560,9 +7580,9 @@
 "rows": 125
 },
 "KXHOUSERACE-CA14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA15-26": {
 "fetched": "2026-11-04",
@@ -7570,9 +7590,9 @@
 "rows": 351
 },
 "KXHOUSERACE-CA15-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA16-26": {
 "fetched": "2026-11-04",
@@ -7580,9 +7600,9 @@
 "rows": 374
 },
 "KXHOUSERACE-CA16-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA17-26": {
 "fetched": "2026-11-04",
@@ -7590,9 +7610,9 @@
 "rows": 361
 },
 "KXHOUSERACE-CA17-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA18-26": {
 "fetched": "2026-11-04",
@@ -7600,9 +7620,9 @@
 "rows": 272
 },
 "KXHOUSERACE-CA18-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA19-26": {
 "fetched": "2026-11-04",
@@ -7610,9 +7630,9 @@
 "rows": 328
 },
 "KXHOUSERACE-CA19-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA20-26": {
 "fetched": "2026-11-04",
@@ -7620,19 +7640,19 @@
 "rows": 398
 },
 "KXHOUSERACE-CA20-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 55
 },
 "KXHOUSERACE-CA21-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 64
 },
 "KXHOUSERACE-CA22-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-CA23-26": {
 "fetched": "2026-11-17",
@@ -7640,9 +7660,9 @@
 "rows": 347
 },
 "KXHOUSERACE-CA23-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 68
 },
 "KXHOUSERACE-CA24-26": {
 "fetched": "2026-11-04",
@@ -7650,9 +7670,9 @@
 "rows": 330
 },
 "KXHOUSERACE-CA24-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA25-26": {
 "fetched": "2026-11-04",
@@ -7660,9 +7680,9 @@
 "rows": 339
 },
 "KXHOUSERACE-CA25-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 74
 },
 "KXHOUSERACE-CA26-26": {
 "fetched": "2026-11-04",
@@ -7670,14 +7690,14 @@
 "rows": 407
 },
 "KXHOUSERACE-CA26-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA27-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 61
 },
 "KXHOUSERACE-CA28-26": {
 "fetched": "2026-11-04",
@@ -7685,9 +7705,9 @@
 "rows": 388
 },
 "KXHOUSERACE-CA28-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA29-26": {
 "fetched": "2026-10-28",
@@ -7695,9 +7715,9 @@
 "rows": 190
 },
 "KXHOUSERACE-CA29-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA30-26": {
 "fetched": "2026-11-04",
@@ -7705,9 +7725,9 @@
 "rows": 344
 },
 "KXHOUSERACE-CA30-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA31-26": {
 "fetched": "2026-11-04",
@@ -7715,9 +7735,9 @@
 "rows": 353
 },
 "KXHOUSERACE-CA31-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA32-26": {
 "fetched": "2026-11-04",
@@ -7725,9 +7745,9 @@
 "rows": 331
 },
 "KXHOUSERACE-CA32-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA33-26": {
 "fetched": "2026-11-04",
@@ -7735,9 +7755,9 @@
 "rows": 336
 },
 "KXHOUSERACE-CA33-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA34-26": {
 "fetched": "2026-10-28",
@@ -7745,9 +7765,9 @@
 "rows": 171
 },
 "KXHOUSERACE-CA34-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA35-26": {
 "fetched": "2026-11-04",
@@ -7755,9 +7775,9 @@
 "rows": 395
 },
 "KXHOUSERACE-CA35-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA36-26": {
 "fetched": "2026-11-04",
@@ -7765,9 +7785,9 @@
 "rows": 453
 },
 "KXHOUSERACE-CA36-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA37-26": {
 "fetched": "2026-10-28",
@@ -7775,9 +7795,9 @@
 "rows": 154
 },
 "KXHOUSERACE-CA37-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA38-26": {
 "fetched": "2026-11-04",
@@ -7785,9 +7805,9 @@
 "rows": 325
 },
 "KXHOUSERACE-CA38-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA39-26": {
 "fetched": "2026-11-04",
@@ -7795,19 +7815,19 @@
 "rows": 459
 },
 "KXHOUSERACE-CA39-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA40-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 59
+"rows": 73
 },
 "KXHOUSERACE-CA41-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-CA42-26": {
 "fetched": "2026-11-04",
@@ -7815,9 +7835,9 @@
 "rows": 335
 },
 "KXHOUSERACE-CA42-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CA43-26": {
 "fetched": "2026-11-04",
@@ -7825,9 +7845,9 @@
 "rows": 362
 },
 "KXHOUSERACE-CA43-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA44-26": {
 "fetched": "2026-11-04",
@@ -7835,14 +7855,14 @@
 "rows": 305
 },
 "KXHOUSERACE-CA44-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA45-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-CA46-26": {
 "fetched": "2026-11-04",
@@ -7850,14 +7870,14 @@
 "rows": 360
 },
 "KXHOUSERACE-CA46-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA47-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 56
 },
 "KXHOUSERACE-CA48-26": {
 "fetched": "2026-11-05",
@@ -7865,14 +7885,14 @@
 "rows": 405
 },
 "KXHOUSERACE-CA48-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-CA49-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 79
 },
 "KXHOUSERACE-CA50-26": {
 "fetched": "2026-11-04",
@@ -7880,9 +7900,9 @@
 "rows": 462
 },
 "KXHOUSERACE-CA50-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CA51-26": {
 "fetched": "2026-11-04",
@@ -7890,9 +7910,9 @@
 "rows": 354
 },
 "KXHOUSERACE-CA51-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-CA52-26": {
 "fetched": "2026-11-04",
@@ -7900,9 +7920,9 @@
 "rows": 472
 },
 "KXHOUSERACE-CA52-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CO01-26": {
 "fetched": "2026-11-04",
@@ -7910,9 +7930,9 @@
 "rows": 399
 },
 "KXHOUSERACE-CO01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CO02-26": {
 "fetched": "2026-11-04",
@@ -7920,14 +7940,14 @@
 "rows": 461
 },
 "KXHOUSERACE-CO02-28": {
-"fetched": "2026-12-07",
-"final": false,
-"rows": 47
-},
-"KXHOUSERACE-CO03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
 "rows": 55
+},
+"KXHOUSERACE-CO03-28": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 71
 },
 "KXHOUSERACE-CO04-26": {
 "fetched": "2026-11-13",
@@ -7935,9 +7955,9 @@
 "rows": 522
 },
 "KXHOUSERACE-CO04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 72
 },
 "KXHOUSERACE-CO05-26": {
 "fetched": "2026-11-05",
@@ -7945,9 +7965,9 @@
 "rows": 518
 },
 "KXHOUSERACE-CO05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-CO06-26": {
 "fetched": "2026-11-04",
@@ -7955,9 +7975,9 @@
 "rows": 380
 },
 "KXHOUSERACE-CO06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-CO07-26": {
 "fetched": "2026-11-04",
@@ -7965,14 +7985,14 @@
 "rows": 357
 },
 "KXHOUSERACE-CO07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CO08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 71
 },
 "KXHOUSERACE-CT01-26": {
 "fetched": "2026-11-04",
@@ -7980,9 +8000,9 @@
 "rows": 363
 },
 "KXHOUSERACE-CT01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CT02-26": {
 "fetched": "2026-11-04",
@@ -7990,9 +8010,9 @@
 "rows": 294
 },
 "KXHOUSERACE-CT02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 76
 },
 "KXHOUSERACE-CT03-26": {
 "fetched": "2026-11-04",
@@ -8000,9 +8020,9 @@
 "rows": 326
 },
 "KXHOUSERACE-CT03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-CT04-26": {
 "fetched": "2026-11-04",
@@ -8010,14 +8030,14 @@
 "rows": 329
 },
 "KXHOUSERACE-CT04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-CT05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-DCAL-26": {
 "fetched": "2026-12-11",
@@ -8030,9 +8050,9 @@
 "rows": 367
 },
 "KXHOUSERACE-DEAL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 31
+"rows": 38
 },
 "KXHOUSERACE-FL01-26": {
 "fetched": "2026-11-04",
@@ -8040,9 +8060,9 @@
 "rows": 397
 },
 "KXHOUSERACE-FL01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-FL02-26": {
 "fetched": "2026-11-04",
@@ -8050,9 +8070,9 @@
 "rows": 491
 },
 "KXHOUSERACE-FL02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 81
 },
 "KXHOUSERACE-FL03-26": {
 "fetched": "2026-11-04",
@@ -8060,9 +8080,9 @@
 "rows": 419
 },
 "KXHOUSERACE-FL03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 61
 },
 "KXHOUSERACE-FL04-26": {
 "fetched": "2026-11-04",
@@ -8070,9 +8090,9 @@
 "rows": 406
 },
 "KXHOUSERACE-FL04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 71
 },
 "KXHOUSERACE-FL05-26": {
 "fetched": "2026-11-04",
@@ -8080,9 +8100,9 @@
 "rows": 398
 },
 "KXHOUSERACE-FL05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-FL06-26": {
 "fetched": "2026-11-04",
@@ -8090,9 +8110,9 @@
 "rows": 401
 },
 "KXHOUSERACE-FL06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 30
+"rows": 37
 },
 "KXHOUSERACE-FL07-26": {
 "fetched": "2026-11-10",
@@ -8100,9 +8120,9 @@
 "rows": 510
 },
 "KXHOUSERACE-FL07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 71
 },
 "KXHOUSERACE-FL08-26": {
 "fetched": "2026-11-04",
@@ -8110,9 +8130,9 @@
 "rows": 369
 },
 "KXHOUSERACE-FL08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 82
 },
 "KXHOUSERACE-FL09-26": {
 "fetched": "2026-11-10",
@@ -8120,9 +8140,9 @@
 "rows": 502
 },
 "KXHOUSERACE-FL09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 71
 },
 "KXHOUSERACE-FL10-26": {
 "fetched": "2026-11-04",
@@ -8130,9 +8150,9 @@
 "rows": 463
 },
 "KXHOUSERACE-FL10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 72
 },
 "KXHOUSERACE-FL11-26": {
 "fetched": "2026-11-04",
@@ -8140,9 +8160,9 @@
 "rows": 459
 },
 "KXHOUSERACE-FL11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 80
 },
 "KXHOUSERACE-FL12-26": {
 "fetched": "2026-11-04",
@@ -8150,14 +8170,14 @@
 "rows": 390
 },
 "KXHOUSERACE-FL12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 74
 },
 "KXHOUSERACE-FL13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 71
 },
 "KXHOUSERACE-FL14-26": {
 "fetched": "2026-11-04",
@@ -8165,9 +8185,9 @@
 "rows": 541
 },
 "KXHOUSERACE-FL14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-FL15-26": {
 "fetched": "2026-11-04",
@@ -8175,9 +8195,9 @@
 "rows": 510
 },
 "KXHOUSERACE-FL15-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 63
 },
 "KXHOUSERACE-FL16-26": {
 "fetched": "2026-11-04",
@@ -8185,9 +8205,9 @@
 "rows": 377
 },
 "KXHOUSERACE-FL16-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-FL17-26": {
 "fetched": "2026-11-04",
@@ -8195,9 +8215,9 @@
 "rows": 356
 },
 "KXHOUSERACE-FL17-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-FL18-26": {
 "fetched": "2026-11-04",
@@ -8205,9 +8225,9 @@
 "rows": 397
 },
 "KXHOUSERACE-FL18-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 80
 },
 "KXHOUSERACE-FL19-26": {
 "fetched": "2026-11-04",
@@ -8215,9 +8235,9 @@
 "rows": 438
 },
 "KXHOUSERACE-FL19-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-FL20-26": {
 "fetched": "2026-11-04",
@@ -8225,9 +8245,9 @@
 "rows": 459
 },
 "KXHOUSERACE-FL20-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-FL21-26": {
 "fetched": "2026-11-04",
@@ -8235,9 +8255,9 @@
 "rows": 431
 },
 "KXHOUSERACE-FL21-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 77
 },
 "KXHOUSERACE-FL22-26": {
 "fetched": "2026-11-04",
@@ -8245,14 +8265,14 @@
 "rows": 510
 },
 "KXHOUSERACE-FL22-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-FL23-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-FL24-26": {
 "fetched": "2026-11-04",
@@ -8260,9 +8280,9 @@
 "rows": 473
 },
 "KXHOUSERACE-FL24-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-FL25-26": {
 "fetched": "2026-11-04",
@@ -8270,9 +8290,9 @@
 "rows": 502
 },
 "KXHOUSERACE-FL25-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-FL26-26": {
 "fetched": "2026-11-09",
@@ -8280,9 +8300,9 @@
 "rows": 387
 },
 "KXHOUSERACE-FL26-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 69
 },
 "KXHOUSERACE-FL27-26": {
 "fetched": "2026-11-11",
@@ -8290,9 +8310,9 @@
 "rows": 487
 },
 "KXHOUSERACE-FL27-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 69
 },
 "KXHOUSERACE-FL28-26": {
 "fetched": "2026-11-04",
@@ -8300,9 +8320,9 @@
 "rows": 365
 },
 "KXHOUSERACE-FL28-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-GA01-26": {
 "fetched": "2026-11-04",
@@ -8310,9 +8330,9 @@
 "rows": 395
 },
 "KXHOUSERACE-GA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-GA02-26": {
 "fetched": "2026-11-04",
@@ -8320,9 +8340,9 @@
 "rows": 412
 },
 "KXHOUSERACE-GA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 64
 },
 "KXHOUSERACE-GA03-26": {
 "fetched": "2026-11-04",
@@ -8330,9 +8350,9 @@
 "rows": 433
 },
 "KXHOUSERACE-GA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-GA04-26": {
 "fetched": "2026-11-04",
@@ -8340,9 +8360,9 @@
 "rows": 390
 },
 "KXHOUSERACE-GA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-GA05-26": {
 "fetched": "2026-11-04",
@@ -8350,9 +8370,9 @@
 "rows": 364
 },
 "KXHOUSERACE-GA05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-GA06-26": {
 "fetched": "2026-11-04",
@@ -8360,9 +8380,9 @@
 "rows": 361
 },
 "KXHOUSERACE-GA06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 82
 },
 "KXHOUSERACE-GA07-26": {
 "fetched": "2026-11-04",
@@ -8370,9 +8390,9 @@
 "rows": 489
 },
 "KXHOUSERACE-GA07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXHOUSERACE-GA08-26": {
 "fetched": "2026-11-04",
@@ -8380,9 +8400,9 @@
 "rows": 410
 },
 "KXHOUSERACE-GA08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-GA09-26": {
 "fetched": "2026-11-04",
@@ -8390,9 +8410,9 @@
 "rows": 464
 },
 "KXHOUSERACE-GA09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-GA10-26": {
 "fetched": "2026-11-04",
@@ -8400,9 +8420,9 @@
 "rows": 381
 },
 "KXHOUSERACE-GA10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 67
 },
 "KXHOUSERACE-GA11-26": {
 "fetched": "2026-11-04",
@@ -8410,9 +8430,9 @@
 "rows": 478
 },
 "KXHOUSERACE-GA11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-GA12-26": {
 "fetched": "2026-11-04",
@@ -8420,9 +8440,9 @@
 "rows": 410
 },
 "KXHOUSERACE-GA12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 81
 },
 "KXHOUSERACE-GA13-26": {
 "fetched": "2026-11-04",
@@ -8430,9 +8450,9 @@
 "rows": 465
 },
 "KXHOUSERACE-GA13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-GA14-26": {
 "fetched": "2026-11-04",
@@ -8440,9 +8460,9 @@
 "rows": 401
 },
 "KXHOUSERACE-GA14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 40
+"rows": 53
 },
 "KXHOUSERACE-HI01-26": {
 "fetched": "2026-11-04",
@@ -8450,9 +8470,9 @@
 "rows": 302
 },
 "KXHOUSERACE-HI01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-HI02-26": {
 "fetched": "2026-11-04",
@@ -8460,14 +8480,14 @@
 "rows": 447
 },
 "KXHOUSERACE-HI02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-IA02-26": {
 "fetched": "2026-11-04",
@@ -8475,14 +8495,14 @@
 "rows": 451
 },
 "KXHOUSERACE-IA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-IA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 73
 },
 "KXHOUSERACE-IA04-26": {
 "fetched": "2026-11-04",
@@ -8490,9 +8510,9 @@
 "rows": 501
 },
 "KXHOUSERACE-IA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-ID01-26": {
 "fetched": "2026-11-04",
@@ -8500,9 +8520,9 @@
 "rows": 335
 },
 "KXHOUSERACE-ID01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-ID02-26": {
 "fetched": "2026-11-04",
@@ -8510,9 +8530,9 @@
 "rows": 417
 },
 "KXHOUSERACE-ID02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-IL01-26": {
 "fetched": "2026-11-04",
@@ -8520,9 +8540,9 @@
 "rows": 368
 },
 "KXHOUSERACE-IL01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL02-26": {
 "fetched": "2026-11-04",
@@ -8530,9 +8550,9 @@
 "rows": 315
 },
 "KXHOUSERACE-IL02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL03-26": {
 "fetched": "2026-11-04",
@@ -8540,9 +8560,9 @@
 "rows": 330
 },
 "KXHOUSERACE-IL03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL04-26": {
 "fetched": "2026-11-04",
@@ -8550,9 +8570,9 @@
 "rows": 547
 },
 "KXHOUSERACE-IL04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL05-26": {
 "fetched": "2026-11-04",
@@ -8560,9 +8580,9 @@
 "rows": 363
 },
 "KXHOUSERACE-IL05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL06-26": {
 "fetched": "2026-11-04",
@@ -8570,9 +8590,9 @@
 "rows": 357
 },
 "KXHOUSERACE-IL06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 78
 },
 "KXHOUSERACE-IL07-26": {
 "fetched": "2026-11-04",
@@ -8580,9 +8600,9 @@
 "rows": 300
 },
 "KXHOUSERACE-IL07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL08-26": {
 "fetched": "2026-11-04",
@@ -8590,9 +8610,9 @@
 "rows": 321
 },
 "KXHOUSERACE-IL08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 76
 },
 "KXHOUSERACE-IL09-26": {
 "fetched": "2026-11-04",
@@ -8600,9 +8620,9 @@
 "rows": 368
 },
 "KXHOUSERACE-IL09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL10-26": {
 "fetched": "2026-11-04",
@@ -8610,9 +8630,9 @@
 "rows": 371
 },
 "KXHOUSERACE-IL10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-IL11-26": {
 "fetched": "2026-11-04",
@@ -8620,9 +8640,9 @@
 "rows": 410
 },
 "KXHOUSERACE-IL11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 77
 },
 "KXHOUSERACE-IL12-26": {
 "fetched": "2026-11-04",
@@ -8630,9 +8650,9 @@
 "rows": 409
 },
 "KXHOUSERACE-IL12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 66
 },
 "KXHOUSERACE-IL13-26": {
 "fetched": "2026-11-04",
@@ -8640,9 +8660,9 @@
 "rows": 365
 },
 "KXHOUSERACE-IL13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 62
 },
 "KXHOUSERACE-IL14-26": {
 "fetched": "2026-11-04",
@@ -8650,9 +8670,9 @@
 "rows": 421
 },
 "KXHOUSERACE-IL14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 76
 },
 "KXHOUSERACE-IL15-26": {
 "fetched": "2026-11-04",
@@ -8660,9 +8680,9 @@
 "rows": 399
 },
 "KXHOUSERACE-IL15-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 28
+"rows": 41
 },
 "KXHOUSERACE-IL16-26": {
 "fetched": "2026-11-04",
@@ -8670,19 +8690,19 @@
 "rows": 453
 },
 "KXHOUSERACE-IL16-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 80
 },
 "KXHOUSERACE-IL17-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 82
 },
 "KXHOUSERACE-IN01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-IN02-26": {
 "fetched": "2026-11-04",
@@ -8690,9 +8710,9 @@
 "rows": 471
 },
 "KXHOUSERACE-IN02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 59
 },
 "KXHOUSERACE-IN03-26": {
 "fetched": "2026-11-04",
@@ -8700,9 +8720,9 @@
 "rows": 394
 },
 "KXHOUSERACE-IN03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 82
 },
 "KXHOUSERACE-IN04-26": {
 "fetched": "2026-11-04",
@@ -8710,9 +8730,9 @@
 "rows": 442
 },
 "KXHOUSERACE-IN04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 68
 },
 "KXHOUSERACE-IN05-26": {
 "fetched": "2026-11-04",
@@ -8720,9 +8740,9 @@
 "rows": 470
 },
 "KXHOUSERACE-IN05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 71
 },
 "KXHOUSERACE-IN06-26": {
 "fetched": "2026-11-04",
@@ -8730,14 +8750,14 @@
 "rows": 433
 },
 "KXHOUSERACE-IN06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 50
+"rows": 64
 },
 "KXHOUSERACE-IN07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 64
 },
 "KXHOUSERACE-IN08-26": {
 "fetched": "2026-11-04",
@@ -8745,9 +8765,9 @@
 "rows": 433
 },
 "KXHOUSERACE-IN08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 64
 },
 "KXHOUSERACE-IN09-26": {
 "fetched": "2026-11-04",
@@ -8755,9 +8775,9 @@
 "rows": 453
 },
 "KXHOUSERACE-IN09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 79
 },
 "KXHOUSERACE-KS01-26": {
 "fetched": "2026-11-04",
@@ -8765,9 +8785,9 @@
 "rows": 369
 },
 "KXHOUSERACE-KS01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-KS02-26": {
 "fetched": "2026-11-04",
@@ -8775,9 +8795,9 @@
 "rows": 470
 },
 "KXHOUSERACE-KS02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 81
 },
 "KXHOUSERACE-KS03-26": {
 "fetched": "2026-11-04",
@@ -8785,9 +8805,9 @@
 "rows": 439
 },
 "KXHOUSERACE-KS03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-KS04-26": {
 "fetched": "2026-11-04",
@@ -8795,9 +8815,9 @@
 "rows": 452
 },
 "KXHOUSERACE-KS04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 80
 },
 "KXHOUSERACE-KY01-26": {
 "fetched": "2026-11-04",
@@ -8805,9 +8825,9 @@
 "rows": 425
 },
 "KXHOUSERACE-KY01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-KY02-26": {
 "fetched": "2026-11-04",
@@ -8815,9 +8835,9 @@
 "rows": 409
 },
 "KXHOUSERACE-KY02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-KY03-26": {
 "fetched": "2026-11-04",
@@ -8825,9 +8845,9 @@
 "rows": 391
 },
 "KXHOUSERACE-KY03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 43
+"rows": 50
 },
 "KXHOUSERACE-KY04-26": {
 "fetched": "2026-11-04",
@@ -8835,9 +8855,9 @@
 "rows": 405
 },
 "KXHOUSERACE-KY04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 74
 },
 "KXHOUSERACE-KY05-26": {
 "fetched": "2026-11-04",
@@ -8845,9 +8865,9 @@
 "rows": 365
 },
 "KXHOUSERACE-KY05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-KY06-26": {
 "fetched": "2026-11-04",
@@ -8855,9 +8875,9 @@
 "rows": 462
 },
 "KXHOUSERACE-KY06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 72
 },
 "KXHOUSERACE-LA01-26": {
 "fetched": "2026-11-04",
@@ -8865,9 +8885,9 @@
 "rows": 436
 },
 "KXHOUSERACE-LA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 53
 },
 "KXHOUSERACE-LA02-26": {
 "fetched": "2026-11-04",
@@ -8875,9 +8895,9 @@
 "rows": 432
 },
 "KXHOUSERACE-LA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 60
 },
 "KXHOUSERACE-LA03-26": {
 "fetched": "2026-11-04",
@@ -8885,9 +8905,9 @@
 "rows": 404
 },
 "KXHOUSERACE-LA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 47
 },
 "KXHOUSERACE-LA04-26": {
 "fetched": "2026-11-04",
@@ -8895,29 +8915,29 @@
 "rows": 424
 },
 "KXHOUSERACE-LA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 60
 },
 "KXHOUSERACE-LA05-26": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 453
+"fetched": "2026-12-15",
+"final": true,
+"rows": 457
 },
 "KXHOUSERACE-LA05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 68
 },
 "KXHOUSERACE-LA06-26": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 510
+"fetched": "2026-12-15",
+"final": true,
+"rows": 514
 },
 "KXHOUSERACE-LA06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 77
 },
 "KXHOUSERACE-MA01-26": {
 "fetched": "2026-11-04",
@@ -8925,9 +8945,9 @@
 "rows": 340
 },
 "KXHOUSERACE-MA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 68
 },
 "KXHOUSERACE-MA02-26": {
 "fetched": "2026-11-04",
@@ -8935,7 +8955,7 @@
 "rows": 311
 },
 "KXHOUSERACE-MA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
 "rows": 10
 },
@@ -8945,9 +8965,9 @@
 "rows": 302
 },
 "KXHOUSERACE-MA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MA04-26": {
 "fetched": "2026-11-04",
@@ -8955,9 +8975,9 @@
 "rows": 324
 },
 "KXHOUSERACE-MA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MA05-26": {
 "fetched": "2026-11-04",
@@ -8965,9 +8985,9 @@
 "rows": 306
 },
 "KXHOUSERACE-MA05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MA06-26": {
 "fetched": "2026-11-04",
@@ -8975,9 +8995,9 @@
 "rows": 357
 },
 "KXHOUSERACE-MA06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MA07-26": {
 "fetched": "2026-11-04",
@@ -8985,9 +9005,9 @@
 "rows": 323
 },
 "KXHOUSERACE-MA07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MA08-26": {
 "fetched": "2026-11-04",
@@ -8995,9 +9015,9 @@
 "rows": 289
 },
 "KXHOUSERACE-MA08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MA09-26": {
 "fetched": "2026-11-04",
@@ -9005,9 +9025,9 @@
 "rows": 337
 },
 "KXHOUSERACE-MA09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 31
+"rows": 33
 },
 "KXHOUSERACE-MD01-26": {
 "fetched": "2026-11-04",
@@ -9015,9 +9035,9 @@
 "rows": 462
 },
 "KXHOUSERACE-MD01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 61
+"rows": 74
 },
 "KXHOUSERACE-MD02-26": {
 "fetched": "2026-11-04",
@@ -9025,9 +9045,9 @@
 "rows": 427
 },
 "KXHOUSERACE-MD02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MD03-26": {
 "fetched": "2026-11-04",
@@ -9035,9 +9055,9 @@
 "rows": 322
 },
 "KXHOUSERACE-MD03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-MD04-26": {
 "fetched": "2026-11-04",
@@ -9045,9 +9065,9 @@
 "rows": 297
 },
 "KXHOUSERACE-MD04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MD05-26": {
 "fetched": "2026-11-04",
@@ -9055,9 +9075,9 @@
 "rows": 345
 },
 "KXHOUSERACE-MD05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-MD06-26": {
 "fetched": "2026-11-04",
@@ -9065,9 +9085,9 @@
 "rows": 465
 },
 "KXHOUSERACE-MD06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-MD07-26": {
 "fetched": "2026-11-04",
@@ -9075,9 +9095,9 @@
 "rows": 342
 },
 "KXHOUSERACE-MD07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MD08-26": {
 "fetched": "2026-11-04",
@@ -9085,9 +9105,9 @@
 "rows": 335
 },
 "KXHOUSERACE-MD08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-ME01-26": {
 "fetched": "2026-11-04",
@@ -9095,14 +9115,14 @@
 "rows": 376
 },
 "KXHOUSERACE-ME01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-ME02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 72
 },
 "KXHOUSERACE-MI01-26": {
 "fetched": "2026-11-04",
@@ -9110,9 +9130,9 @@
 "rows": 395
 },
 "KXHOUSERACE-MI01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 42
+"rows": 53
 },
 "KXHOUSERACE-MI02-26": {
 "fetched": "2026-11-04",
@@ -9120,19 +9140,19 @@
 "rows": 443
 },
 "KXHOUSERACE-MI02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MI03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-MI04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-MI05-26": {
 "fetched": "2026-11-04",
@@ -9140,9 +9160,9 @@
 "rows": 406
 },
 "KXHOUSERACE-MI05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 30
+"rows": 37
 },
 "KXHOUSERACE-MI06-26": {
 "fetched": "2026-11-04",
@@ -9150,19 +9170,19 @@
 "rows": 377
 },
 "KXHOUSERACE-MI06-28": {
-"fetched": "2026-12-07",
-"final": false,
-"rows": 47
-},
-"KXHOUSERACE-MI07-28": {
-"fetched": "2026-12-07",
-"final": false,
-"rows": 57
-},
-"KXHOUSERACE-MI08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
 "rows": 55
+},
+"KXHOUSERACE-MI07-28": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 73
+},
+"KXHOUSERACE-MI08-28": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 71
 },
 "KXHOUSERACE-MI09-26": {
 "fetched": "2026-11-04",
@@ -9170,14 +9190,14 @@
 "rows": 400
 },
 "KXHOUSERACE-MI09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MI10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-MI11-26": {
 "fetched": "2026-11-04",
@@ -9185,9 +9205,9 @@
 "rows": 338
 },
 "KXHOUSERACE-MI11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 59
+"rows": 71
 },
 "KXHOUSERACE-MI12-26": {
 "fetched": "2026-11-04",
@@ -9195,9 +9215,9 @@
 "rows": 337
 },
 "KXHOUSERACE-MI12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MI13-26": {
 "fetched": "2026-11-04",
@@ -9205,9 +9225,9 @@
 "rows": 367
 },
 "KXHOUSERACE-MI13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MN01-26": {
 "fetched": "2026-12-04",
@@ -9215,14 +9235,14 @@
 "rows": 580
 },
 "KXHOUSERACE-MN01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 72
 },
 "KXHOUSERACE-MN02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-MN03-26": {
 "fetched": "2026-11-04",
@@ -9230,9 +9250,9 @@
 "rows": 381
 },
 "KXHOUSERACE-MN03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MN04-26": {
 "fetched": "2026-11-04",
@@ -9240,9 +9260,9 @@
 "rows": 416
 },
 "KXHOUSERACE-MN04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MN05-26": {
 "fetched": "2026-11-04",
@@ -9250,9 +9270,9 @@
 "rows": 468
 },
 "KXHOUSERACE-MN05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MN06-26": {
 "fetched": "2026-11-04",
@@ -9260,9 +9280,9 @@
 "rows": 479
 },
 "KXHOUSERACE-MN06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 70
 },
 "KXHOUSERACE-MN07-26": {
 "fetched": "2026-11-04",
@@ -9270,9 +9290,9 @@
 "rows": 444
 },
 "KXHOUSERACE-MN07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MN08-26": {
 "fetched": "2026-11-04",
@@ -9280,9 +9300,9 @@
 "rows": 471
 },
 "KXHOUSERACE-MN08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 73
 },
 "KXHOUSERACE-MO01-26": {
 "fetched": "2026-11-04",
@@ -9290,9 +9310,9 @@
 "rows": 440
 },
 "KXHOUSERACE-MO01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MO02-26": {
 "fetched": "2026-11-04",
@@ -9300,9 +9320,9 @@
 "rows": 444
 },
 "KXHOUSERACE-MO02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-MO03-26": {
 "fetched": "2026-11-04",
@@ -9310,9 +9330,9 @@
 "rows": 340
 },
 "KXHOUSERACE-MO03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 70
 },
 "KXHOUSERACE-MO04-26": {
 "fetched": "2026-11-04",
@@ -9320,14 +9340,14 @@
 "rows": 406
 },
 "KXHOUSERACE-MO04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-MO05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-MO06-26": {
 "fetched": "2026-11-04",
@@ -9335,9 +9355,9 @@
 "rows": 439
 },
 "KXHOUSERACE-MO06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MO07-26": {
 "fetched": "2026-11-04",
@@ -9345,9 +9365,9 @@
 "rows": 351
 },
 "KXHOUSERACE-MO07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MO08-26": {
 "fetched": "2026-11-04",
@@ -9355,9 +9375,9 @@
 "rows": 286
 },
 "KXHOUSERACE-MO08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MS01-26": {
 "fetched": "2026-11-04",
@@ -9365,9 +9385,9 @@
 "rows": 425
 },
 "KXHOUSERACE-MS01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MS02-26": {
 "fetched": "2026-11-04",
@@ -9375,9 +9395,9 @@
 "rows": 485
 },
 "KXHOUSERACE-MS02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 53
 },
 "KXHOUSERACE-MS03-26": {
 "fetched": "2026-11-04",
@@ -9385,9 +9405,9 @@
 "rows": 335
 },
 "KXHOUSERACE-MS03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 34
+"rows": 48
 },
 "KXHOUSERACE-MS04-26": {
 "fetched": "2026-11-04",
@@ -9395,14 +9415,14 @@
 "rows": 345
 },
 "KXHOUSERACE-MS04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-MT01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-MT02-26": {
 "fetched": "2026-11-04",
@@ -9410,14 +9430,14 @@
 "rows": 385
 },
 "KXHOUSERACE-MT02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NC01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-NC02-26": {
 "fetched": "2026-11-04",
@@ -9425,9 +9445,9 @@
 "rows": 325
 },
 "KXHOUSERACE-NC02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NC03-26": {
 "fetched": "2026-11-12",
@@ -9435,9 +9455,9 @@
 "rows": 437
 },
 "KXHOUSERACE-NC03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 69
 },
 "KXHOUSERACE-NC04-26": {
 "fetched": "2026-11-04",
@@ -9445,9 +9465,9 @@
 "rows": 319
 },
 "KXHOUSERACE-NC04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NC05-26": {
 "fetched": "2026-11-24",
@@ -9455,9 +9475,9 @@
 "rows": 468
 },
 "KXHOUSERACE-NC05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 74
 },
 "KXHOUSERACE-NC06-26": {
 "fetched": "2026-11-05",
@@ -9465,9 +9485,9 @@
 "rows": 442
 },
 "KXHOUSERACE-NC06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 73
 },
 "KXHOUSERACE-NC07-26": {
 "fetched": "2026-11-16",
@@ -9475,9 +9495,9 @@
 "rows": 425
 },
 "KXHOUSERACE-NC07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 71
 },
 "KXHOUSERACE-NC08-26": {
 "fetched": "2026-11-07",
@@ -9485,9 +9505,9 @@
 "rows": 401
 },
 "KXHOUSERACE-NC08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 61
+"rows": 76
 },
 "KXHOUSERACE-NC09-26": {
 "fetched": "2026-11-05",
@@ -9495,9 +9515,9 @@
 "rows": 485
 },
 "KXHOUSERACE-NC09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 73
 },
 "KXHOUSERACE-NC10-26": {
 "fetched": "2026-11-21",
@@ -9505,14 +9525,14 @@
 "rows": 469
 },
 "KXHOUSERACE-NC10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-NC11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 74
 },
 "KXHOUSERACE-NC12-26": {
 "fetched": "2026-11-04",
@@ -9520,9 +9540,9 @@
 "rows": 361
 },
 "KXHOUSERACE-NC12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NC13-26": {
 "fetched": "2026-11-05",
@@ -9530,9 +9550,9 @@
 "rows": 375
 },
 "KXHOUSERACE-NC13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 72
 },
 "KXHOUSERACE-NC14-26": {
 "fetched": "2026-11-05",
@@ -9540,9 +9560,9 @@
 "rows": 384
 },
 "KXHOUSERACE-NC14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 73
 },
 "KXHOUSERACE-NDAL-26": {
 "fetched": "2026-11-04",
@@ -9550,9 +9570,9 @@
 "rows": 419
 },
 "KXHOUSERACE-NDAL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NE01-26": {
 "fetched": "2026-11-05",
@@ -9560,14 +9580,14 @@
 "rows": 563
 },
 "KXHOUSERACE-NE01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-NE02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 50
+"rows": 58
 },
 "KXHOUSERACE-NE03-26": {
 "fetched": "2026-11-04",
@@ -9575,14 +9595,14 @@
 "rows": 378
 },
 "KXHOUSERACE-NE03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NH01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 67
 },
 "KXHOUSERACE-NH02-26": {
 "fetched": "2026-11-04",
@@ -9590,9 +9610,9 @@
 "rows": 347
 },
 "KXHOUSERACE-NH02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-NJ01-26": {
 "fetched": "2026-11-04",
@@ -9600,9 +9620,9 @@
 "rows": 341
 },
 "KXHOUSERACE-NJ01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NJ02-26": {
 "fetched": "2026-11-06",
@@ -9610,9 +9630,9 @@
 "rows": 516
 },
 "KXHOUSERACE-NJ02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 70
 },
 "KXHOUSERACE-NJ03-26": {
 "fetched": "2026-11-04",
@@ -9620,9 +9640,9 @@
 "rows": 459
 },
 "KXHOUSERACE-NJ03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 71
 },
 "KXHOUSERACE-NJ04-26": {
 "fetched": "2026-11-04",
@@ -9630,14 +9650,14 @@
 "rows": 392
 },
 "KXHOUSERACE-NJ04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 62
 },
 "KXHOUSERACE-NJ05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 45
+"rows": 58
 },
 "KXHOUSERACE-NJ06-26": {
 "fetched": "2026-11-04",
@@ -9645,14 +9665,14 @@
 "rows": 352
 },
 "KXHOUSERACE-NJ06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 76
 },
 "KXHOUSERACE-NJ07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 67
 },
 "KXHOUSERACE-NJ08-26": {
 "fetched": "2026-11-04",
@@ -9660,14 +9680,14 @@
 "rows": 403
 },
 "KXHOUSERACE-NJ08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NJ09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-NJ10-26": {
 "fetched": "2026-11-04",
@@ -9675,9 +9695,9 @@
 "rows": 337
 },
 "KXHOUSERACE-NJ10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 21
+"rows": 23
 },
 "KXHOUSERACE-NJ11-26": {
 "fetched": "2026-11-04",
@@ -9685,9 +9705,9 @@
 "rows": 493
 },
 "KXHOUSERACE-NJ11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 78
 },
 "KXHOUSERACE-NJ12-26": {
 "fetched": "2026-11-04",
@@ -9695,9 +9715,9 @@
 "rows": 446
 },
 "KXHOUSERACE-NJ12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NM01-26": {
 "fetched": "2026-11-04",
@@ -9705,14 +9725,14 @@
 "rows": 454
 },
 "KXHOUSERACE-NM01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 45
+"rows": 59
 },
 "KXHOUSERACE-NM02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 66
 },
 "KXHOUSERACE-NM03-26": {
 "fetched": "2026-11-04",
@@ -9720,14 +9740,14 @@
 "rows": 431
 },
 "KXHOUSERACE-NM03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 61
 },
 "KXHOUSERACE-NV01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-NV02-26": {
 "fetched": "2026-11-05",
@@ -9735,19 +9755,19 @@
 "rows": 520
 },
 "KXHOUSERACE-NV02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 67
 },
 "KXHOUSERACE-NV03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 66
 },
 "KXHOUSERACE-NV04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 68
 },
 "KXHOUSERACE-NY01-26": {
 "fetched": "2026-11-05",
@@ -9755,9 +9775,9 @@
 "rows": 544
 },
 "KXHOUSERACE-NY01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 70
 },
 "KXHOUSERACE-NY02-26": {
 "fetched": "2026-11-05",
@@ -9765,19 +9785,19 @@
 "rows": 374
 },
 "KXHOUSERACE-NY02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 74
 },
 "KXHOUSERACE-NY03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 67
 },
 "KXHOUSERACE-NY04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 66
 },
 "KXHOUSERACE-NY05-26": {
 "fetched": "2026-11-04",
@@ -9785,9 +9805,9 @@
 "rows": 327
 },
 "KXHOUSERACE-NY05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY06-26": {
 "fetched": "2026-11-04",
@@ -9795,9 +9815,9 @@
 "rows": 324
 },
 "KXHOUSERACE-NY06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 59
+"rows": 74
 },
 "KXHOUSERACE-NY07-26": {
 "fetched": "2026-11-04",
@@ -9805,9 +9825,9 @@
 "rows": 282
 },
 "KXHOUSERACE-NY07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY08-26": {
 "fetched": "2026-11-04",
@@ -9815,9 +9835,9 @@
 "rows": 305
 },
 "KXHOUSERACE-NY08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY09-26": {
 "fetched": "2026-11-04",
@@ -9825,9 +9845,9 @@
 "rows": 371
 },
 "KXHOUSERACE-NY09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY10-26": {
 "fetched": "2026-11-04",
@@ -9835,9 +9855,9 @@
 "rows": 385
 },
 "KXHOUSERACE-NY10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY11-26": {
 "fetched": "2026-11-04",
@@ -9845,9 +9865,9 @@
 "rows": 535
 },
 "KXHOUSERACE-NY11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 80
 },
 "KXHOUSERACE-NY12-26": {
 "fetched": "2026-11-04",
@@ -9855,9 +9875,9 @@
 "rows": 364
 },
 "KXHOUSERACE-NY12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY13-26": {
 "fetched": "2026-11-04",
@@ -9865,9 +9885,9 @@
 "rows": 284
 },
 "KXHOUSERACE-NY13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY14-26": {
 "fetched": "2026-11-04",
@@ -9875,9 +9895,9 @@
 "rows": 363
 },
 "KXHOUSERACE-NY14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY15-26": {
 "fetched": "2026-11-04",
@@ -9885,9 +9905,9 @@
 "rows": 347
 },
 "KXHOUSERACE-NY15-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY16-26": {
 "fetched": "2026-11-04",
@@ -9895,24 +9915,24 @@
 "rows": 358
 },
 "KXHOUSERACE-NY16-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-NY17-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 69
 },
 "KXHOUSERACE-NY18-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 61
 },
 "KXHOUSERACE-NY19-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 69
 },
 "KXHOUSERACE-NY20-26": {
 "fetched": "2026-11-04",
@@ -9920,9 +9940,9 @@
 "rows": 391
 },
 "KXHOUSERACE-NY20-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 70
 },
 "KXHOUSERACE-NY21-26": {
 "fetched": "2026-11-07",
@@ -9930,14 +9950,14 @@
 "rows": 525
 },
 "KXHOUSERACE-NY21-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 80
 },
 "KXHOUSERACE-NY22-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-NY23-26": {
 "fetched": "2026-11-04",
@@ -9945,9 +9965,9 @@
 "rows": 449
 },
 "KXHOUSERACE-NY23-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 76
 },
 "KXHOUSERACE-NY24-26": {
 "fetched": "2026-11-04",
@@ -9955,9 +9975,9 @@
 "rows": 357
 },
 "KXHOUSERACE-NY24-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 82
 },
 "KXHOUSERACE-NY25-26": {
 "fetched": "2026-11-04",
@@ -9965,9 +9985,9 @@
 "rows": 348
 },
 "KXHOUSERACE-NY25-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-NY26-26": {
 "fetched": "2026-11-04",
@@ -9975,14 +9995,14 @@
 "rows": 338
 },
 "KXHOUSERACE-NY26-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OH01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-OH02-26": {
 "fetched": "2026-11-04",
@@ -9990,9 +10010,9 @@
 "rows": 317
 },
 "KXHOUSERACE-OH02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OH03-26": {
 "fetched": "2026-11-04",
@@ -10000,9 +10020,9 @@
 "rows": 323
 },
 "KXHOUSERACE-OH03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OH04-26": {
 "fetched": "2026-11-04",
@@ -10010,9 +10030,9 @@
 "rows": 383
 },
 "KXHOUSERACE-OH04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OH05-26": {
 "fetched": "2026-11-04",
@@ -10020,9 +10040,9 @@
 "rows": 449
 },
 "KXHOUSERACE-OH05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 68
 },
 "KXHOUSERACE-OH06-26": {
 "fetched": "2026-11-04",
@@ -10030,9 +10050,9 @@
 "rows": 452
 },
 "KXHOUSERACE-OH06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OH07-26": {
 "fetched": "2026-11-04",
@@ -10040,9 +10060,9 @@
 "rows": 506
 },
 "KXHOUSERACE-OH07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 73
 },
 "KXHOUSERACE-OH08-26": {
 "fetched": "2026-11-04",
@@ -10050,14 +10070,14 @@
 "rows": 322
 },
 "KXHOUSERACE-OH08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 75
 },
 "KXHOUSERACE-OH09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-OH10-26": {
 "fetched": "2026-11-05",
@@ -10065,9 +10085,9 @@
 "rows": 486
 },
 "KXHOUSERACE-OH10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-OH11-26": {
 "fetched": "2026-11-04",
@@ -10075,9 +10095,9 @@
 "rows": 325
 },
 "KXHOUSERACE-OH11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OH12-26": {
 "fetched": "2026-11-04",
@@ -10085,14 +10105,14 @@
 "rows": 434
 },
 "KXHOUSERACE-OH12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OH13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 50
+"rows": 64
 },
 "KXHOUSERACE-OH14-26": {
 "fetched": "2026-11-04",
@@ -10100,9 +10120,9 @@
 "rows": 432
 },
 "KXHOUSERACE-OH14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-OH15-26": {
 "fetched": "2026-11-04",
@@ -10110,9 +10130,9 @@
 "rows": 444
 },
 "KXHOUSERACE-OH15-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-OK01-26": {
 "fetched": "2026-11-04",
@@ -10120,9 +10140,9 @@
 "rows": 433
 },
 "KXHOUSERACE-OK01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 77
 },
 "KXHOUSERACE-OK02-26": {
 "fetched": "2026-11-04",
@@ -10130,9 +10150,9 @@
 "rows": 415
 },
 "KXHOUSERACE-OK02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OK03-26": {
 "fetched": "2026-11-04",
@@ -10140,9 +10160,9 @@
 "rows": 482
 },
 "KXHOUSERACE-OK03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OK04-26": {
 "fetched": "2026-11-04",
@@ -10150,9 +10170,9 @@
 "rows": 470
 },
 "KXHOUSERACE-OK04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OK05-26": {
 "fetched": "2026-11-05",
@@ -10160,9 +10180,9 @@
 "rows": 446
 },
 "KXHOUSERACE-OK05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 67
 },
 "KXHOUSERACE-OR01-26": {
 "fetched": "2026-11-04",
@@ -10170,9 +10190,9 @@
 "rows": 365
 },
 "KXHOUSERACE-OR01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-OR02-26": {
 "fetched": "2026-11-04",
@@ -10180,9 +10200,9 @@
 "rows": 372
 },
 "KXHOUSERACE-OR02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-OR03-26": {
 "fetched": "2026-11-04",
@@ -10190,9 +10210,9 @@
 "rows": 343
 },
 "KXHOUSERACE-OR03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-OR04-26": {
 "fetched": "2026-11-04",
@@ -10200,14 +10220,14 @@
 "rows": 361
 },
 "KXHOUSERACE-OR04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-OR05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 66
 },
 "KXHOUSERACE-OR06-26": {
 "fetched": "2026-11-04",
@@ -10215,14 +10235,14 @@
 "rows": 372
 },
 "KXHOUSERACE-OR06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 69
 },
 "KXHOUSERACE-PA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 68
 },
 "KXHOUSERACE-PA02-26": {
 "fetched": "2026-11-04",
@@ -10230,9 +10250,9 @@
 "rows": 336
 },
 "KXHOUSERACE-PA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-PA03-26": {
 "fetched": "2026-11-04",
@@ -10240,9 +10260,9 @@
 "rows": 357
 },
 "KXHOUSERACE-PA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-PA04-26": {
 "fetched": "2026-11-04",
@@ -10250,9 +10270,9 @@
 "rows": 430
 },
 "KXHOUSERACE-PA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 58
 },
 "KXHOUSERACE-PA05-26": {
 "fetched": "2026-11-04",
@@ -10260,9 +10280,9 @@
 "rows": 384
 },
 "KXHOUSERACE-PA05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-PA06-26": {
 "fetched": "2026-11-04",
@@ -10270,19 +10290,19 @@
 "rows": 333
 },
 "KXHOUSERACE-PA06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 59
+"rows": 74
 },
 "KXHOUSERACE-PA07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-PA08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-PA09-26": {
 "fetched": "2026-11-04",
@@ -10290,14 +10310,14 @@
 "rows": 401
 },
 "KXHOUSERACE-PA09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-PA10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 70
 },
 "KXHOUSERACE-PA11-26": {
 "fetched": "2026-11-04",
@@ -10305,9 +10325,9 @@
 "rows": 463
 },
 "KXHOUSERACE-PA11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 73
 },
 "KXHOUSERACE-PA12-26": {
 "fetched": "2026-11-04",
@@ -10315,9 +10335,9 @@
 "rows": 415
 },
 "KXHOUSERACE-PA12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-PA13-26": {
 "fetched": "2026-11-04",
@@ -10325,9 +10345,9 @@
 "rows": 389
 },
 "KXHOUSERACE-PA13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-PA14-26": {
 "fetched": "2026-11-04",
@@ -10335,9 +10355,9 @@
 "rows": 391
 },
 "KXHOUSERACE-PA14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-PA15-26": {
 "fetched": "2026-11-04",
@@ -10345,9 +10365,9 @@
 "rows": 380
 },
 "KXHOUSERACE-PA15-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-PA16-26": {
 "fetched": "2026-11-04",
@@ -10355,14 +10375,14 @@
 "rows": 384
 },
 "KXHOUSERACE-PA16-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 45
+"rows": 60
 },
 "KXHOUSERACE-PA17-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 63
 },
 "KXHOUSERACE-RI01-26": {
 "fetched": "2026-11-04",
@@ -10370,9 +10390,9 @@
 "rows": 336
 },
 "KXHOUSERACE-RI01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-RI02-26": {
 "fetched": "2026-11-04",
@@ -10380,9 +10400,9 @@
 "rows": 343
 },
 "KXHOUSERACE-RI02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 42
+"rows": 51
 },
 "KXHOUSERACE-SC01-26": {
 "fetched": "2026-11-07",
@@ -10390,9 +10410,9 @@
 "rows": 498
 },
 "KXHOUSERACE-SC01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 69
 },
 "KXHOUSERACE-SC02-26": {
 "fetched": "2026-11-11",
@@ -10400,9 +10420,9 @@
 "rows": 416
 },
 "KXHOUSERACE-SC02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 69
 },
 "KXHOUSERACE-SC03-26": {
 "fetched": "2026-11-04",
@@ -10410,9 +10430,9 @@
 "rows": 347
 },
 "KXHOUSERACE-SC03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-SC04-26": {
 "fetched": "2026-11-04",
@@ -10420,9 +10440,9 @@
 "rows": 412
 },
 "KXHOUSERACE-SC04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-SC05-26": {
 "fetched": "2026-11-04",
@@ -10430,9 +10450,9 @@
 "rows": 365
 },
 "KXHOUSERACE-SC05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-SC06-26": {
 "fetched": "2026-11-04",
@@ -10440,9 +10460,9 @@
 "rows": 454
 },
 "KXHOUSERACE-SC06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-SC07-26": {
 "fetched": "2026-11-04",
@@ -10450,9 +10470,9 @@
 "rows": 467
 },
 "KXHOUSERACE-SC07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 69
 },
 "KXHOUSERACE-SDAL-26": {
 "fetched": "2026-11-04",
@@ -10460,9 +10480,9 @@
 "rows": 419
 },
 "KXHOUSERACE-SDAL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-TN01-26": {
 "fetched": "2026-11-04",
@@ -10470,9 +10490,9 @@
 "rows": 307
 },
 "KXHOUSERACE-TN01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TN02-26": {
 "fetched": "2026-11-04",
@@ -10480,9 +10500,9 @@
 "rows": 372
 },
 "KXHOUSERACE-TN02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-TN03-26": {
 "fetched": "2026-11-04",
@@ -10490,9 +10510,9 @@
 "rows": 472
 },
 "KXHOUSERACE-TN03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-TN04-26": {
 "fetched": "2026-11-26",
@@ -10500,9 +10520,9 @@
 "rows": 389
 },
 "KXHOUSERACE-TN04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 59
+"rows": 71
 },
 "KXHOUSERACE-TN05-26": {
 "fetched": "2026-11-04",
@@ -10510,9 +10530,9 @@
 "rows": 494
 },
 "KXHOUSERACE-TN05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-TN06-26": {
 "fetched": "2026-11-04",
@@ -10520,9 +10540,9 @@
 "rows": 421
 },
 "KXHOUSERACE-TN06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-TN07-26": {
 "fetched": "2026-11-05",
@@ -10530,9 +10550,9 @@
 "rows": 413
 },
 "KXHOUSERACE-TN07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-TN08-26": {
 "fetched": "2026-11-04",
@@ -10540,9 +10560,9 @@
 "rows": 471
 },
 "KXHOUSERACE-TN08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 61
 },
 "KXHOUSERACE-TN09-26": {
 "fetched": "2026-11-05",
@@ -10550,9 +10570,9 @@
 "rows": 448
 },
 "KXHOUSERACE-TN09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-TX01-26": {
 "fetched": "2026-11-04",
@@ -10560,9 +10580,9 @@
 "rows": 424
 },
 "KXHOUSERACE-TX01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX02-26": {
 "fetched": "2026-11-05",
@@ -10570,9 +10590,9 @@
 "rows": 360
 },
 "KXHOUSERACE-TX02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-TX03-26": {
 "fetched": "2026-11-04",
@@ -10580,9 +10600,9 @@
 "rows": 444
 },
 "KXHOUSERACE-TX03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 35
+"rows": 45
 },
 "KXHOUSERACE-TX04-26": {
 "fetched": "2026-11-04",
@@ -10590,9 +10610,9 @@
 "rows": 397
 },
 "KXHOUSERACE-TX04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-TX05-26": {
 "fetched": "2026-11-05",
@@ -10600,9 +10620,9 @@
 "rows": 391
 },
 "KXHOUSERACE-TX05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 63
 },
 "KXHOUSERACE-TX06-26": {
 "fetched": "2026-11-04",
@@ -10610,9 +10630,9 @@
 "rows": 424
 },
 "KXHOUSERACE-TX06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXHOUSERACE-TX07-26": {
 "fetched": "2026-11-04",
@@ -10620,9 +10640,9 @@
 "rows": 466
 },
 "KXHOUSERACE-TX07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX08-26": {
 "fetched": "2026-11-04",
@@ -10630,14 +10650,14 @@
 "rows": 408
 },
 "KXHOUSERACE-TX08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXHOUSERACE-TX09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 68
 },
 "KXHOUSERACE-TX10-26": {
 "fetched": "2026-11-04",
@@ -10645,9 +10665,9 @@
 "rows": 449
 },
 "KXHOUSERACE-TX10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 78
 },
 "KXHOUSERACE-TX11-26": {
 "fetched": "2026-11-04",
@@ -10655,9 +10675,9 @@
 "rows": 456
 },
 "KXHOUSERACE-TX11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX12-26": {
 "fetched": "2026-11-04",
@@ -10665,9 +10685,9 @@
 "rows": 493
 },
 "KXHOUSERACE-TX12-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 32
+"rows": 46
 },
 "KXHOUSERACE-TX13-26": {
 "fetched": "2026-11-04",
@@ -10675,9 +10695,9 @@
 "rows": 485
 },
 "KXHOUSERACE-TX13-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX14-26": {
 "fetched": "2026-11-04",
@@ -10685,14 +10705,14 @@
 "rows": 396
 },
 "KXHOUSERACE-TX14-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 63
 },
 "KXHOUSERACE-TX15-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 56
+"rows": 70
 },
 "KXHOUSERACE-TX16-26": {
 "fetched": "2026-11-04",
@@ -10700,9 +10720,9 @@
 "rows": 337
 },
 "KXHOUSERACE-TX16-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-TX17-26": {
 "fetched": "2026-11-04",
@@ -10710,9 +10730,9 @@
 "rows": 388
 },
 "KXHOUSERACE-TX17-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 42
+"rows": 54
 },
 "KXHOUSERACE-TX18-26": {
 "fetched": "2026-11-04",
@@ -10720,9 +10740,9 @@
 "rows": 298
 },
 "KXHOUSERACE-TX18-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX19-26": {
 "fetched": "2026-11-04",
@@ -10730,9 +10750,9 @@
 "rows": 362
 },
 "KXHOUSERACE-TX19-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX20-26": {
 "fetched": "2026-11-04",
@@ -10740,9 +10760,9 @@
 "rows": 362
 },
 "KXHOUSERACE-TX20-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX21-26": {
 "fetched": "2026-11-04",
@@ -10750,9 +10770,9 @@
 "rows": 524
 },
 "KXHOUSERACE-TX21-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-TX22-26": {
 "fetched": "2026-11-05",
@@ -10760,9 +10780,9 @@
 "rows": 351
 },
 "KXHOUSERACE-TX22-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 65
 },
 "KXHOUSERACE-TX23-26": {
 "fetched": "2026-11-04",
@@ -10770,9 +10790,9 @@
 "rows": 561
 },
 "KXHOUSERACE-TX23-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 70
 },
 "KXHOUSERACE-TX24-26": {
 "fetched": "2026-11-04",
@@ -10780,9 +10800,9 @@
 "rows": 412
 },
 "KXHOUSERACE-TX24-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 63
 },
 "KXHOUSERACE-TX25-26": {
 "fetched": "2026-11-04",
@@ -10790,9 +10810,9 @@
 "rows": 429
 },
 "KXHOUSERACE-TX25-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 40
+"rows": 52
 },
 "KXHOUSERACE-TX26-26": {
 "fetched": "2026-11-04",
@@ -10800,9 +10820,9 @@
 "rows": 446
 },
 "KXHOUSERACE-TX26-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-TX27-26": {
 "fetched": "2026-11-05",
@@ -10810,14 +10830,14 @@
 "rows": 393
 },
 "KXHOUSERACE-TX27-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 65
 },
 "KXHOUSERACE-TX28-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 68
 },
 "KXHOUSERACE-TX29-26": {
 "fetched": "2026-11-04",
@@ -10825,9 +10845,9 @@
 "rows": 358
 },
 "KXHOUSERACE-TX29-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-TX30-26": {
 "fetched": "2026-11-04",
@@ -10835,7 +10855,7 @@
 "rows": 484
 },
 "KXHOUSERACE-TX30-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
 "rows": 8
 },
@@ -10845,14 +10865,14 @@
 "rows": 433
 },
 "KXHOUSERACE-TX31-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-TX32-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 49
+"rows": 63
 },
 "KXHOUSERACE-TX33-26": {
 "fetched": "2026-11-04",
@@ -10860,19 +10880,19 @@
 "rows": 265
 },
 "KXHOUSERACE-TX33-28": {
-"fetched": "2026-12-07",
-"final": false,
-"rows": 46
-},
-"KXHOUSERACE-TX34-28": {
-"fetched": "2026-12-07",
-"final": false,
-"rows": 55
-},
-"KXHOUSERACE-TX35-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
 "rows": 60
+},
+"KXHOUSERACE-TX34-28": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 69
+},
+"KXHOUSERACE-TX35-28": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 74
 },
 "KXHOUSERACE-TX36-26": {
 "fetched": "2026-11-04",
@@ -10880,9 +10900,9 @@
 "rows": 447
 },
 "KXHOUSERACE-TX36-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 61
 },
 "KXHOUSERACE-TX37-26": {
 "fetched": "2026-11-04",
@@ -10890,9 +10910,9 @@
 "rows": 383
 },
 "KXHOUSERACE-TX37-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 55
 },
 "KXHOUSERACE-TX38-26": {
 "fetched": "2026-11-05",
@@ -10900,24 +10920,24 @@
 "rows": 417
 },
 "KXHOUSERACE-TX38-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 47
+"rows": 61
 },
 "KXHOUSERACE-UT01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 45
+"rows": 59
 },
 "KXHOUSERACE-UT02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 45
+"rows": 59
 },
 "KXHOUSERACE-UT03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-UT04-26": {
 "fetched": "2026-11-06",
@@ -10925,19 +10945,19 @@
 "rows": 414
 },
 "KXHOUSERACE-UT04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 45
+"rows": 59
 },
 "KXHOUSERACE-VA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 68
 },
 "KXHOUSERACE-VA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 55
+"rows": 69
 },
 "KXHOUSERACE-VA03-26": {
 "fetched": "2026-11-04",
@@ -10945,9 +10965,9 @@
 "rows": 350
 },
 "KXHOUSERACE-VA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-VA04-26": {
 "fetched": "2026-11-04",
@@ -10955,7 +10975,7 @@
 "rows": 404
 },
 "KXHOUSERACE-VA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
 "rows": 13
 },
@@ -10965,9 +10985,9 @@
 "rows": 505
 },
 "KXHOUSERACE-VA05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 68
 },
 "KXHOUSERACE-VA06-26": {
 "fetched": "2026-11-04",
@@ -10975,14 +10995,14 @@
 "rows": 543
 },
 "KXHOUSERACE-VA06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXHOUSERACE-VA07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 62
 },
 "KXHOUSERACE-VA08-26": {
 "fetched": "2026-11-04",
@@ -10990,9 +11010,9 @@
 "rows": 433
 },
 "KXHOUSERACE-VA08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-VA09-26": {
 "fetched": "2026-11-04",
@@ -11000,14 +11020,14 @@
 "rows": 466
 },
 "KXHOUSERACE-VA09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-VA10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 43
+"rows": 58
 },
 "KXHOUSERACE-VA11-26": {
 "fetched": "2026-11-04",
@@ -11015,9 +11035,9 @@
 "rows": 399
 },
 "KXHOUSERACE-VA11-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-VTAL-26": {
 "fetched": "2026-11-04",
@@ -11025,9 +11045,9 @@
 "rows": 342
 },
 "KXHOUSERACE-VTAL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 45
+"rows": 59
 },
 "KXHOUSERACE-WA01-26": {
 "fetched": "2026-11-04",
@@ -11035,9 +11055,9 @@
 "rows": 341
 },
 "KXHOUSERACE-WA01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 59
+"rows": 74
 },
 "KXHOUSERACE-WA02-26": {
 "fetched": "2026-11-04",
@@ -11045,14 +11065,14 @@
 "rows": 323
 },
 "KXHOUSERACE-WA02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
 "rows": 8
 },
 "KXHOUSERACE-WA03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 66
 },
 "KXHOUSERACE-WA04-26": {
 "fetched": "2026-11-06",
@@ -11060,9 +11080,9 @@
 "rows": 546
 },
 "KXHOUSERACE-WA04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 61
+"rows": 77
 },
 "KXHOUSERACE-WA05-26": {
 "fetched": "2026-11-10",
@@ -11070,9 +11090,9 @@
 "rows": 487
 },
 "KXHOUSERACE-WA05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 53
+"rows": 67
 },
 "KXHOUSERACE-WA06-26": {
 "fetched": "2026-11-04",
@@ -11080,9 +11100,9 @@
 "rows": 357
 },
 "KXHOUSERACE-WA06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 76
 },
 "KXHOUSERACE-WA07-26": {
 "fetched": "2026-11-04",
@@ -11090,14 +11110,14 @@
 "rows": 322
 },
 "KXHOUSERACE-WA07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 75
 },
 "KXHOUSERACE-WA08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 46
+"rows": 60
 },
 "KXHOUSERACE-WA09-26": {
 "fetched": "2026-11-04",
@@ -11105,9 +11125,9 @@
 "rows": 392
 },
 "KXHOUSERACE-WA09-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-WA10-26": {
 "fetched": "2026-11-04",
@@ -11115,14 +11135,14 @@
 "rows": 337
 },
 "KXHOUSERACE-WA10-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-WI01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 72
 },
 "KXHOUSERACE-WI02-26": {
 "fetched": "2026-11-04",
@@ -11130,14 +11150,14 @@
 "rows": 333
 },
 "KXHOUSERACE-WI02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-WI03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 74
 },
 "KXHOUSERACE-WI04-26": {
 "fetched": "2026-11-04",
@@ -11145,9 +11165,9 @@
 "rows": 308
 },
 "KXHOUSERACE-WI04-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-WI05-26": {
 "fetched": "2026-11-04",
@@ -11155,9 +11175,9 @@
 "rows": 427
 },
 "KXHOUSERACE-WI05-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 59
+"rows": 68
 },
 "KXHOUSERACE-WI06-26": {
 "fetched": "2026-11-04",
@@ -11165,9 +11185,9 @@
 "rows": 463
 },
 "KXHOUSERACE-WI06-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 57
+"rows": 71
 },
 "KXHOUSERACE-WI07-26": {
 "fetched": "2026-11-04",
@@ -11175,9 +11195,9 @@
 "rows": 441
 },
 "KXHOUSERACE-WI07-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 54
+"rows": 66
 },
 "KXHOUSERACE-WI08-26": {
 "fetched": "2026-11-04",
@@ -11185,9 +11205,9 @@
 "rows": 512
 },
 "KXHOUSERACE-WI08-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 74
 },
 "KXHOUSERACE-WV01-26": {
 "fetched": "2026-11-04",
@@ -11195,9 +11215,9 @@
 "rows": 463
 },
 "KXHOUSERACE-WV01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-WV02-26": {
 "fetched": "2026-11-04",
@@ -11205,9 +11225,9 @@
 "rows": 337
 },
 "KXHOUSERACE-WV02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERACE-WYAL-26": {
 "fetched": "2026-11-04",
@@ -11215,9 +11235,9 @@
 "rows": 487
 },
 "KXHOUSERACE-WYAL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 56
 },
 "KXHOUSERUNOFFMOVD-LA05RO26GFIR": {
 "fetched": "2026-12-11",
@@ -11250,9 +11270,9 @@
 "rows": 743
 },
 "KXHOUSESPEAKERRUN-27": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 83
 },
 "KXHOUSESUPERPACPLEDGE-28": {
 "fetched": "2026-12-12",
@@ -11340,9 +11360,9 @@
 "rows": 182
 },
 "KXHOUSEWINSTATE-LAD": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 604
+"fetched": "2026-12-15",
+"final": true,
+"rows": 610
 },
 "KXHOUSEWINSTATE-MID": {
 "fetched": "2026-11-04",
@@ -11505,14 +11525,14 @@
 "rows": 425
 },
 "KXIASTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXIASTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXIATREASR-26NOV03": {
 "fetched": "2026-11-06",
@@ -11560,14 +11580,14 @@
 "rows": 117
 },
 "KXIDSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXIDSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXIHOUSEWON-26NOV03": {
 "fetched": "2026-12-04",
@@ -11700,14 +11720,14 @@
 "rows": 41
 },
 "KXILSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXILSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXINDCOUNT-27JAN03": {
 "fetched": "2026-12-04",
@@ -11840,14 +11860,14 @@
 "rows": 302
 },
 "KXINSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXINSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 35
 },
 "KXINXPARTYCOMBO-30JAN": {
 "fetched": "2026-12-14",
@@ -11948,6 +11968,11 @@
 "fetched": "2026-12-12",
 "final": false,
 "rows": 15
+},
+"KXISRAELPOSTELECTIONPM-26OCT27": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 10
 },
 "KXISRAELPRES-28JUN24": {
 "fetched": "2026-12-08",
@@ -13075,14 +13100,14 @@
 "rows": 410
 },
 "KXKSSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXKSSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXKSSUPREMECOURT-26NOV03": {
 "fetched": "2026-12-03",
@@ -13150,14 +13175,14 @@
 "rows": 218
 },
 "KXKYSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXKYSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXLA1-26": {
 "fetched": "2026-10-27",
@@ -13355,14 +13380,14 @@
 "rows": 103
 },
 "KXLASTATELEG-27HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 34
+"rows": 42
 },
 "KXLASTATELEG-27SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXLASTSTATECALL24": {
 "fetched": "2026-10-27",
@@ -13445,9 +13470,9 @@
 "rows": 289
 },
 "KXLESOTHOPARLI-28FEB17": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 12
+"rows": 24
 },
 "KXLEXMAYOR-26": {
 "fetched": "2026-11-04",
@@ -13509,10 +13534,25 @@
 "final": true,
 "rows": 0
 },
+"KXLOCALELECTION-26MELEWISTONMAYORR": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 6
+},
+"KXLOCALELECTION-26WIWAUKESHACOUNTYEXECS": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 4
+},
 "KXLOCALELECTION-27ILELGINMAYOR": {
 "fetched": "2026-12-12",
 "final": false,
 "rows": 2
+},
+"KXLOCALELECTION-27VTRUTLANDMAYOR": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 7
 },
 "KXLOCALELECTION-27WIGREENBAYMAYOR": {
 "fetched": "2026-12-12",
@@ -13969,20 +14009,25 @@
 "final": true,
 "rows": 234
 },
+"KXMARSHALLPRES-28JAN03": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 10
+},
 "KXMASSIERUN-28": {
 "fetched": "2026-12-11",
 "final": false,
 "rows": 196
 },
 "KXMASTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXMASTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXMAUBER": {
 "fetched": "2026-10-27",
@@ -14220,14 +14265,14 @@
 "rows": 160
 },
 "KXMDSTATELEG-30HOD": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 26
+"rows": 40
 },
 "KXMDSTATELEG-30SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXME02D-26": {
 "fetched": "2026-10-27",
@@ -14300,14 +14345,14 @@
 "rows": 494
 },
 "KXMESTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 36
+"rows": 50
 },
 "KXMESTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 32
+"rows": 46
 },
 "KXMETXCOMBO-26NOV": {
 "fetched": "2026-11-04",
@@ -17520,19 +17565,19 @@
 "rows": 291
 },
 "KXMIDTERMMOV-WV01R": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 1256
+"fetched": "2026-12-15",
+"final": true,
+"rows": 1283
 },
 "KXMIDTERMMOV-WV02R": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 1216
+"fetched": "2026-12-15",
+"final": true,
+"rows": 1235
 },
 "KXMIDTERMMOV-WVSENR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 1652
+"fetched": "2026-12-15",
+"final": true,
+"rows": 1687
 },
 "KXMIDTERMMOV-WYALR": {
 "fetched": "2026-11-11",
@@ -20030,19 +20075,19 @@
 "rows": 727
 },
 "KXMIDTERMVOTETURN-WV01": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 681
+"fetched": "2026-12-15",
+"final": true,
+"rows": 715
 },
 "KXMIDTERMVOTETURN-WV02": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 467
+"fetched": "2026-12-15",
+"final": true,
+"rows": 488
 },
 "KXMIDTERMVOTETURN-WVSEN": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 802
+"fetched": "2026-12-15",
+"final": true,
+"rows": 846
 },
 "KXMIDTERMVOTETURN-WYAL": {
 "fetched": "2026-11-11",
@@ -20180,19 +20225,19 @@
 "rows": 311
 },
 "KXMISTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXMISTATELEG-30SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXMIYAZAKIGOV-26DEC27": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 9
+"rows": 33
 },
 "KXMN2D-26": {
 "fetched": "2026-10-27",
@@ -20270,14 +20315,14 @@
 "rows": 150
 },
 "KXMNSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 47
 },
 "KXMNSTATELEG-30SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXMO01D-26": {
 "fetched": "2026-10-27",
@@ -20363,6 +20408,11 @@
 "fetched": "2026-12-11",
 "final": false,
 "rows": 225
+},
+"KXMOPRESPRIMARYLAW-28JAN01": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 1
 },
 "KXMOPRIMARY-01R26": {
 "fetched": "2026-10-27",
@@ -20455,14 +20505,14 @@
 "rows": 146
 },
 "KXMOSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXMOSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXMOSUPREMECOURT-26NOV03": {
 "fetched": "2026-12-07",
@@ -20600,14 +20650,14 @@
 "rows": 23
 },
 "KXMSSTATELEG-27HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 34
+"rows": 48
 },
 "KXMSSTATELEG-27SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 36
+"rows": 50
 },
 "KXMT01D-26": {
 "fetched": "2026-10-27",
@@ -20630,14 +20680,14 @@
 "rows": 49
 },
 "KXMTSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXMTSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXMURKOWSKIENDORSE-26NOV03": {
 "fetched": "2026-10-27",
@@ -20820,14 +20870,14 @@
 "rows": 19
 },
 "KXNCSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 37
+"rows": 51
 },
 "KXNCSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 47
 },
 "KXNDALR-26": {
 "fetched": "2026-10-27",
@@ -20840,14 +20890,14 @@
 "rows": 1075
 },
 "KXNDSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNDSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNE2D-26": {
 "fetched": "2026-10-27",
@@ -20888,6 +20938,11 @@
 "fetched": "2026-11-04",
 "final": true,
 "rows": 159
+},
+"KXNETANYAHUOPPANNOUNCEOUT-28JAN01": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 4
 },
 "KXNETANYAHUOUT-26JUN": {
 "fetched": "2026-10-27",
@@ -21130,14 +21185,14 @@
 "rows": 364
 },
 "KXNHSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 32
+"rows": 46
 },
 "KXNHSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 37
+"rows": 51
 },
 "KXNIAGARASOUTH-25": {
 "fetched": "2026-10-27",
@@ -21235,14 +21290,14 @@
 "rows": 460
 },
 "KXNJSTATELEG-27ASM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNJSTATELEG-27SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNLDCOALITION-27JAN01": {
 "fetched": "2026-10-29",
@@ -21275,14 +21330,14 @@
 "rows": 22
 },
 "KXNMSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNMSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNOBELPEACE-26": {
 "fetched": "2026-10-27",
@@ -21440,14 +21495,14 @@
 "rows": 71
 },
 "KXNVSTATELEG-28ASM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 47
 },
 "KXNVSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNVTREASR-26NOV03": {
 "fetched": "2026-11-04",
@@ -21725,14 +21780,14 @@
 "rows": 46
 },
 "KXNYSTATELEG-28ASM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNYSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXNYTTRUMPAPPROVAL-26DEC31": {
 "fetched": "2026-10-28",
@@ -21910,14 +21965,14 @@
 "rows": 69
 },
 "KXOHSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXOHSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXOHTREASR-26NOV03": {
 "fetched": "2026-11-09",
@@ -21970,14 +22025,14 @@
 "rows": 46
 },
 "KXOKSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXOKSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXONTLIBLEAD-26NOV21": {
 "fetched": "2026-11-24",
@@ -22045,14 +22100,14 @@
 "rows": 62
 },
 "KXORSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXORSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXOSAKAGOV-27APR11": {
 "fetched": "2026-12-13",
@@ -22098,6 +22153,11 @@
 "fetched": "2026-10-28",
 "final": true,
 "rows": 848
+},
+"KXOYOGOV-27FEB06": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 7
 },
 "KXPA07D-26": {
 "fetched": "2026-10-27",
@@ -22245,14 +22305,14 @@
 "rows": 1150
 },
 "KXPASTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXPASTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 29
+"rows": 43
 },
 "KXPASUPERIORCOURT-25NOV04": {
 "fetched": "2026-10-27",
@@ -22470,9 +22530,9 @@
 "rows": 144
 },
 "KXPOPVOTE-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 58
+"rows": 68
 },
 "KXPOPVOTEMOVD-28NOV07": {
 "fetched": "2026-12-12",
@@ -22605,9 +22665,9 @@
 "rows": 215
 },
 "KXPRESDEBATEPARTNERD-27": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 31
+"rows": 55
 },
 "KXPRESDEBATETWONIGHTD-28": {
 "fetched": "2026-12-12",
@@ -22615,34 +22675,34 @@
 "rows": 16
 },
 "KXPRESDISTRICT-DC-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 48
+"rows": 61
 },
 "KXPRESDISTRICT-ME01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXPRESDISTRICT-ME02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 52
+"rows": 66
 },
 "KXPRESDISTRICT-NE01-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 65
 },
 "KXPRESDISTRICT-NE02-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 50
+"rows": 64
 },
 "KXPRESDISTRICT-NE03-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 44
+"rows": 58
 },
 "KXPRESECUADOR25": {
 "fetched": "2026-10-27",
@@ -22760,254 +22820,254 @@
 "rows": 204
 },
 "KXPRESSTATE-AK-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXPRESSTATE-AL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 80
 },
 "KXPRESSTATE-AR-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 80
 },
 "KXPRESSTATE-AZ-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 76
 },
 "KXPRESSTATE-CA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 78
 },
 "KXPRESSTATE-CO-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 77
 },
 "KXPRESSTATE-CT-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 80
 },
 "KXPRESSTATE-DE-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 76
 },
 "KXPRESSTATE-FL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 60
+"rows": 73
 },
 "KXPRESSTATE-GA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 75
 },
 "KXPRESSTATE-HI-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 80
 },
 "KXPRESSTATE-IA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-ID-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-IL-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-IN-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 80
 },
 "KXPRESSTATE-KS-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 81
 },
 "KXPRESSTATE-KY-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 80
 },
 "KXPRESSTATE-LA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 79
 },
 "KXPRESSTATE-MA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 77
 },
 "KXPRESSTATE-MD-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 79
 },
 "KXPRESSTATE-ME-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 78
 },
 "KXPRESSTATE-MI-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 79
 },
 "KXPRESSTATE-MN-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 81
 },
 "KXPRESSTATE-MO-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXPRESSTATE-MS-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 81
 },
 "KXPRESSTATE-MT-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 82
 },
 "KXPRESSTATE-NC-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 79
 },
 "KXPRESSTATE-ND-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 77
 },
 "KXPRESSTATE-NE-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 79
 },
 "KXPRESSTATE-NH-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXPRESSTATE-NJ-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 78
 },
 "KXPRESSTATE-NM-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 79
 },
 "KXPRESSTATE-NV-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 79
 },
 "KXPRESSTATE-NY-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-OH-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 63
+"rows": 78
 },
 "KXPRESSTATE-OK-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 80
 },
 "KXPRESSTATE-OR-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 80
 },
 "KXPRESSTATE-PA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXPRESSTATE-RI-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-SC-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-SD-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 77
 },
 "KXPRESSTATE-TN-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXPRESSTATE-TX-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 82
 },
 "KXPRESSTATE-UT-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-VA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 66
+"rows": 81
 },
 "KXPRESSTATE-VT-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 79
 },
 "KXPRESSTATE-WA-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 78
 },
 "KXPRESSTATE-WI-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 64
+"rows": 80
 },
 "KXPRESSTATE-WV-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 65
+"rows": 81
 },
 "KXPRESSTATE-WY-28": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 62
+"rows": 75
 },
 "KXPRESTAIWAN-28": {
 "fetched": "2026-12-11",
@@ -23780,9 +23840,9 @@
 "rows": 342
 },
 "KXREDDESTDHOUSE-26NOV03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 250
+"fetched": "2026-12-15",
+"final": true,
+"rows": 254
 },
 "KXREDDESTDSEN-27JAN03": {
 "fetched": "2026-11-18",
@@ -23855,9 +23915,9 @@
 "rows": 4789
 },
 "KXRHOUSEWON-26NOV03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 915
+"fetched": "2026-12-15",
+"final": true,
+"rows": 917
 },
 "KXRICHMONDMAYOR-26OCT17": {
 "fetched": "2026-10-27",
@@ -23885,14 +23945,14 @@
 "rows": 167
 },
 "KXRISTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXRISTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXRIVERSGOV-27FEB06": {
 "fetched": "2026-12-11",
@@ -23955,19 +24015,19 @@
 "rows": 178
 },
 "KXRPRESDELCOUNT-28DESANTIS": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 16
+"rows": 32
 },
 "KXRPRESDELCOUNT-28RUBIO": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 16
+"rows": 32
 },
 "KXRPRESDELCOUNT-28VANCE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 16
+"rows": 32
 },
 "KXRPRESDELEGATE-28IA": {
 "fetched": "2026-12-13",
@@ -23975,9 +24035,9 @@
 "rows": 192
 },
 "KXRPRESDELEGATE-28US100": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 40
+"rows": 70
 },
 "KXRPRESFRACTURED-28AUG31": {
 "fetched": "2026-12-11",
@@ -23985,64 +24045,64 @@
 "rows": 30
 },
 "KXRPRESPRIMARY-28AK": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28AL": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 158
+"rows": 197
 },
 "KXRPRESPRIMARY-28AR": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 207
 },
 "KXRPRESPRIMARY-28AZ": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28CA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28CO": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28CT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28DC": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28DE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28FL": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 206
 },
 "KXRPRESPRIMARY-28GA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 206
 },
 "KXRPRESPRIMARY-28HI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 204
 },
 "KXRPRESPRIMARY-28IA": {
 "fetched": "2026-12-11",
@@ -24050,184 +24110,184 @@
 "rows": 1443
 },
 "KXRPRESPRIMARY-28ID": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28IL": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28IN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28KS": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28KY": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 206
 },
 "KXRPRESPRIMARY-28LA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 206
 },
 "KXRPRESPRIMARY-28MA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28MD": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28ME": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28MI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28MN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 203
 },
 "KXRPRESPRIMARY-28MS": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28MT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28NC": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28ND": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 203
 },
 "KXRPRESPRIMARY-28NE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 204
 },
 "KXRPRESPRIMARY-28NH": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28NJ": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 206
 },
 "KXRPRESPRIMARY-28NM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28NV": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28NY": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28OH": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28OK": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28OR": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28PA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28RI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28SC": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 206
 },
 "KXRPRESPRIMARY-28SD": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28TN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28TX": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28UT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28VA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 206
 },
 "KXRPRESPRIMARY-28VT": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28WA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28WI": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMARY-28WV": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 165
+"rows": 205
 },
 "KXRPRESPRIMWIN-28ANY": {
 "fetched": "2026-12-11",
@@ -24290,9 +24350,9 @@
 "rows": 22
 },
 "KXSAGAGOV-26DEC20": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 9
+"rows": 24
 },
 "KXSALOCAL-26NOV04": {
 "fetched": "2026-11-09",
@@ -24340,9 +24400,9 @@
 "rows": 140
 },
 "KXSARAWAKGPSSEATS-26DEC26": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 247
+"fetched": "2026-12-15",
+"final": true,
+"rows": 263
 },
 "KXSAXANHGOVT-27JAN15": {
 "fetched": "2026-12-08",
@@ -24500,14 +24560,14 @@
 "rows": 172
 },
 "KXSCSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXSCSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXSDPRIMARY-ALD26": {
 "fetched": "2026-10-27",
@@ -24540,14 +24600,14 @@
 "rows": 129
 },
 "KXSDSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXSDSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXSEATTLEMAYORMOV-25NOV04": {
 "fetched": "2026-10-27",
@@ -25499,6 +25559,11 @@
 "final": false,
 "rows": 408
 },
+"KXSERBIAPRESTURNOUT-26DEC27": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 9
+},
 "KXSERBIASNSMOV-26OCT25": {
 "fetched": "2026-10-28",
 "final": true,
@@ -25590,9 +25655,9 @@
 "rows": 31
 },
 "KXSKNPARLI-28JAN23": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 10
+"rows": 22
 },
 "KXSKPRES-30": {
 "fetched": "2026-10-27",
@@ -25675,9 +25740,9 @@
 "rows": 244
 },
 "KXSNAPELECTIONNZ-27JUL02": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 4
+"rows": 6
 },
 "KXSNAPELECTIONRS-27": {
 "fetched": "2026-10-27",
@@ -25723,6 +25788,11 @@
 "fetched": "2026-10-27",
 "final": true,
 "rows": 82
+},
+"KXSOMALILANDHOUSE-28OCT07": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 3
 },
 "KXSONORAGOV-27JUN06": {
 "fetched": "2026-12-11",
@@ -25880,9 +25950,9 @@
 "rows": 756
 },
 "KXSPEAKER120VOTE-27FEB01": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 111
+"rows": 154
 },
 "KXSPEAKER121-28": {
 "fetched": "2026-12-11",
@@ -25890,9 +25960,9 @@
 "rows": 84
 },
 "KXSPEAKERMAJLEADCOMBO-27FEB01": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 82
+"rows": 94
 },
 "KXSPEAKERVOTE-25": {
 "fetched": "2026-10-27",
@@ -26555,9 +26625,9 @@
 "rows": 70
 },
 "KXSTATELEGAR-26DEC15ARS018U": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 20
+"rows": 46
 },
 "KXSTATELEGAR-28NOV07ARH001": {
 "fetched": "2026-12-11",
@@ -35605,9 +35675,9 @@
 "rows": 66
 },
 "KXSTATELEGLA-26DEC12LAS014U": {
-"fetched": "2026-12-07",
-"final": false,
-"rows": 11
+"fetched": "2026-12-15",
+"final": true,
+"rows": 21
 },
 "KXSTATELEGLA-27OCT09LAH001": {
 "fetched": "2026-12-11",
@@ -40375,9 +40445,9 @@
 "rows": 8
 },
 "KXSTATELEGMS-26DEC22MSS034U": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 30
+"rows": 42
 },
 "KXSTATELEGMT-28NOV07MTH001": {
 "fetched": "2026-12-11",
@@ -54289,6 +54359,11 @@
 "final": true,
 "rows": 44
 },
+"KXTAIWANPRESPARTY-28JAN15": {
+"fetched": "2026-12-15",
+"final": false,
+"rows": 3
+},
 "KXTAIWANREF-26": {
 "fetched": "2026-10-27",
 "final": true,
@@ -54510,14 +54585,14 @@
 "rows": 235
 },
 "KXTNSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXTNSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXTOCANTINSGOV-26OCT25": {
 "fetched": "2026-10-27",
@@ -54545,9 +54620,9 @@
 "rows": 200
 },
 "KXTPSENATEMAX-26NOV03": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 391
+"fetched": "2026-12-15",
+"final": true,
+"rows": 411
 },
 "KXTREASRACE-KY-27": {
 "fetched": "2026-12-12",
@@ -55255,14 +55330,14 @@
 "rows": 128
 },
 "KXTXSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 36
+"rows": 50
 },
 "KXTXSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 36
+"rows": 50
 },
 "KXTXSTATEWIDEDEMS-26NOV03": {
 "fetched": "2026-12-11",
@@ -55425,14 +55500,14 @@
 "rows": 196
 },
 "KXUTSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXUTSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 30
+"rows": 32
 },
 "KXUTTARAKHANDASSEMBLY-27MAR22": {
 "fetched": "2026-12-11",
@@ -55580,14 +55655,14 @@
 "rows": 198
 },
 "KXVASTATELEG-27HOD": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXVASTATELEG-27SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXVENEZUELAELECTIONCALL-27APR01": {
 "fetched": "2026-12-11",
@@ -60785,24 +60860,24 @@
 "rows": 469
 },
 "KXVOTEGENERAL-KXHOUSERACE-WV01-26CMIL": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 533
+"fetched": "2026-12-15",
+"final": true,
+"rows": 551
 },
 "KXVOTEGENERAL-KXHOUSERACE-WV01-26VGEO": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 549
+"fetched": "2026-12-15",
+"final": true,
+"rows": 567
 },
 "KXVOTEGENERAL-KXHOUSERACE-WV02-26APAR": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 545
+"fetched": "2026-12-15",
+"final": true,
+"rows": 568
 },
 "KXVOTEGENERAL-KXHOUSERACE-WV02-26RMOO": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 550
+"fetched": "2026-12-15",
+"final": true,
+"rows": 571
 },
 "KXVOTEGENERAL-KXHOUSERACE-WYAL-26CGRA": {
 "fetched": "2026-11-11",
@@ -61340,14 +61415,14 @@
 "rows": 429
 },
 "KXVOTEGENERAL-SENATEWV-26RAND": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 490
+"fetched": "2026-12-15",
+"final": true,
+"rows": 510
 },
 "KXVOTEGENERAL-SENATEWV-26SCAP": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 451
+"fetched": "2026-12-15",
+"final": true,
+"rows": 459
 },
 "KXVOTEGENERAL-SENATEWY-26HHAG": {
 "fetched": "2026-11-11",
@@ -61590,19 +61665,19 @@
 "rows": 104
 },
 "KXVOTEPRIMARY-CHIMAYOR1R27AGIA": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 51
+"rows": 76
 },
 "KXVOTEPRIMARY-CHIMAYOR1R27BJOH": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 35
+"rows": 59
 },
 "KXVOTEPRIMARY-CHIMAYOR1R27SMEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 24
+"rows": 40
 },
 "KXVOTEPRIMARY-COPRIMARY01D26DDEGDDEG": {
 "fetched": "2026-10-27",
@@ -62230,14 +62305,14 @@
 "rows": 94
 },
 "KXVTSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXVTSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXWA4PRIMARY-26": {
 "fetched": "2026-10-27",
@@ -62340,14 +62415,14 @@
 "rows": 124
 },
 "KXWASTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXWASTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXWASUPREME3-26NOV03": {
 "fetched": "2026-11-07",
@@ -62380,9 +62455,9 @@
 "rows": 733
 },
 "KXWICOURT-27": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 22
+"rows": 36
 },
 "KXWICOURTMOV-25": {
 "fetched": "2026-10-27",
@@ -62485,14 +62560,14 @@
 "rows": 34
 },
 "KXWISTATELEG-28ASM": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 38
+"rows": 52
 },
 "KXWISTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 37
+"rows": 51
 },
 "KXWISUPRTURNOUT-26APR07": {
 "fetched": "2026-10-27",
@@ -62520,14 +62595,14 @@
 "rows": 116
 },
 "KXWVSTATELEG-28HOD": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXWVSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXWYPRIMARY-ALD26": {
 "fetched": "2026-10-27",
@@ -62540,14 +62615,14 @@
 "rows": 579
 },
 "KXWYSTATELEG-28HOUSE": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 41
 },
 "KXWYSTATELEG-28SEN": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "final": false,
-"rows": 33
+"rows": 45
 },
 "KXWYSUPREMECOURT-26NOV03": {
 "fetched": "2026-11-07",
