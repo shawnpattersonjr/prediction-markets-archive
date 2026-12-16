@@ -4374,6 +4374,11 @@
 "final": false,
 "rows": 504
 },
+"KXDPRESPRIMARY-28AS": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 30
+},
 "KXDPRESPRIMARY-28AZ": {
 "fetched": "2026-12-15",
 "final": false,
@@ -4394,6 +4399,11 @@
 "final": false,
 "rows": 507
 },
+"KXDPRESPRIMARY-28DA": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 30
+},
 "KXDPRESPRIMARY-28DC": {
 "fetched": "2026-12-15",
 "final": false,
@@ -4413,6 +4423,11 @@
 "fetched": "2026-12-15",
 "final": false,
 "rows": 512
+},
+"KXDPRESPRIMARY-28GU": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 30
 },
 "KXDPRESPRIMARY-28HI": {
 "fetched": "2026-12-15",
@@ -4484,6 +4499,11 @@
 "final": false,
 "rows": 504
 },
+"KXDPRESPRIMARY-28MP": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 30
+},
 "KXDPRESPRIMARY-28MS": {
 "fetched": "2026-12-15",
 "final": false,
@@ -4554,6 +4574,11 @@
 "final": false,
 "rows": 504
 },
+"KXDPRESPRIMARY-28PR": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 30
+},
 "KXDPRESPRIMARY-28RI": {
 "fetched": "2026-12-15",
 "final": false,
@@ -4588,6 +4613,11 @@
 "fetched": "2026-12-15",
 "final": false,
 "rows": 509
+},
+"KXDPRESPRIMARY-28VI": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 30
 },
 "KXDPRESPRIMARY-28VT": {
 "fetched": "2026-12-15",
@@ -5638,6 +5668,16 @@
 "fetched": "2026-12-11",
 "final": false,
 "rows": 625
+},
+"KXFRPRES1R4TH-27-4": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 20
+},
+"KXFRPRES1R5TH-27-5": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 20
 },
 "KXFRPRES1RDEPTMAJ-27MAY01": {
 "fetched": "2026-12-15",
@@ -13535,8 +13575,8 @@
 "rows": 0
 },
 "KXLOCALELECTION-26MELEWISTONMAYORR": {
-"fetched": "2026-12-15",
-"final": false,
+"fetched": "2026-12-16",
+"final": true,
 "rows": 6
 },
 "KXLOCALELECTION-26WIWAUKESHACOUNTYEXECS": {
@@ -20485,8 +20525,8 @@
 "rows": 57
 },
 "KXMOREDISTREF-26NOV04": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-16",
+"final": true,
 "rows": 3
 },
 "KXMORENASEATS-27JUN06": {
@@ -21960,9 +22000,9 @@
 "rows": 410
 },
 "KXOHSENSWORNIN-26": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 69
+"fetched": "2026-12-16",
+"final": true,
+"rows": 74
 },
 "KXOHSTATELEG-28HOUSE": {
 "fetched": "2026-12-15",
@@ -22798,6 +22838,36 @@
 "fetched": "2026-10-27",
 "final": true,
 "rows": 865
+},
+"KXPRESRUN-27APR01": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 60
+},
+"KXPRESRUN-27FEB01": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 60
+},
+"KXPRESRUN-27JAN01": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 60
+},
+"KXPRESRUN-27JUN01": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 60
+},
+"KXPRESRUN-27MAR01": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 60
+},
+"KXPRESRUN-27MAY01": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 60
 },
 "KXPRESRUN-28": {
 "fetched": "2026-12-11",
@@ -24059,6 +24129,11 @@
 "final": false,
 "rows": 207
 },
+"KXRPRESPRIMARY-28AS": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 10
+},
 "KXRPRESPRIMARY-28AZ": {
 "fetched": "2026-12-15",
 "final": false,
@@ -24098,6 +24173,11 @@
 "fetched": "2026-12-15",
 "final": false,
 "rows": 206
+},
+"KXRPRESPRIMARY-28GU": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 10
 },
 "KXRPRESPRIMARY-28HI": {
 "fetched": "2026-12-15",
@@ -24163,6 +24243,16 @@
 "fetched": "2026-12-15",
 "final": false,
 "rows": 203
+},
+"KXRPRESPRIMARY-28MO": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 10
+},
+"KXRPRESPRIMARY-28MP": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 10
 },
 "KXRPRESPRIMARY-28MS": {
 "fetched": "2026-12-15",
@@ -24234,6 +24324,11 @@
 "final": false,
 "rows": 205
 },
+"KXRPRESPRIMARY-28PR": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 10
+},
 "KXRPRESPRIMARY-28RI": {
 "fetched": "2026-12-15",
 "final": false,
@@ -24269,6 +24364,11 @@
 "final": false,
 "rows": 206
 },
+"KXRPRESPRIMARY-28VI": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 10
+},
 "KXRPRESPRIMARY-28VT": {
 "fetched": "2026-12-15",
 "final": false,
@@ -24288,6 +24388,11 @@
 "fetched": "2026-12-15",
 "final": false,
 "rows": 205
+},
+"KXRPRESPRIMARY-28WY": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 10
 },
 "KXRPRESPRIMWIN-28ANY": {
 "fetched": "2026-12-11",
@@ -24455,8 +24560,8 @@
 "rows": 261
 },
 "KXSCHOLTENROGERS-26NOV04": {
-"fetched": "2026-12-12",
-"final": false,
+"fetched": "2026-12-16",
+"final": true,
 "rows": 3
 },
 "KXSCHUMERRUN-28": {
@@ -24920,8 +25025,8 @@
 "rows": 785
 },
 "KXSENATEMID-25": {
-"fetched": "2026-12-11",
-"final": false,
+"fetched": "2026-12-16",
+"final": true,
 "rows": 0
 },
 "KXSENATEMID-26": {
@@ -26625,9 +26730,9 @@
 "rows": 70
 },
 "KXSTATELEGAR-26DEC15ARS018U": {
-"fetched": "2026-12-15",
-"final": false,
-"rows": 46
+"fetched": "2026-12-16",
+"final": true,
+"rows": 50
 },
 "KXSTATELEGAR-28NOV07ARH001": {
 "fetched": "2026-12-11",
@@ -62673,6 +62778,11 @@
 "fetched": "2026-10-27",
 "final": true,
 "rows": 554
+},
+"KXZELENSKYYRESIGN-28": {
+"fetched": "2026-12-16",
+"final": false,
+"rows": 8
 },
 "MANCHIN": {
 "fetched": "2026-10-27",
