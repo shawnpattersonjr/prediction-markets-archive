@@ -4025,9 +4025,9 @@
 "rows": 1920
 },
 "KXDCMINWAGEBALLOT-26NOV": {
-"fetched": "2026-12-12",
-"final": false,
-"rows": 18
+"fetched": "2026-12-18",
+"final": true,
+"rows": 23
 },
 "KXDCMINWAGEPASS-27": {
 "fetched": "2026-12-12",
@@ -4325,9 +4325,9 @@
 "rows": 1323
 },
 "KXDOMINICAPARLI-26DEC16": {
-"fetched": "2026-12-15",
-"final": false,
-"rows": 30
+"fetched": "2026-12-18",
+"final": true,
+"rows": 34
 },
 "KXDPRESDELCOUNT-28AOC": {
 "fetched": "2026-12-15",
@@ -5703,6 +5703,11 @@
 "fetched": "2026-12-11",
 "final": false,
 "rows": 141
+},
+"KXFRPRESDATES-27": {
+"fetched": "2026-12-18",
+"final": false,
+"rows": 6
 },
 "KXFRPRESDROPOUT-27": {
 "fetched": "2026-12-11",
@@ -13580,9 +13585,9 @@
 "rows": 6
 },
 "KXLOCALELECTION-26WIWAUKESHACOUNTYEXECS": {
-"fetched": "2026-12-15",
-"final": false,
-"rows": 4
+"fetched": "2026-12-18",
+"final": true,
+"rows": 6
 },
 "KXLOCALELECTION-27ILELGINMAYOR": {
 "fetched": "2026-12-12",
@@ -55955,9 +55960,9 @@
 "rows": 18
 },
 "KXVICTORIA3RD-26NOV28": {
-"fetched": "2026-12-11",
-"final": false,
-"rows": 346
+"fetched": "2026-12-18",
+"final": true,
+"rows": 428
 },
 "KXVICTORIANSTATE-26NOV28": {
 "fetched": "2026-11-29",
