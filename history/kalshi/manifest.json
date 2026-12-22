@@ -1350,9 +1350,9 @@
 "rows": 87
 },
 "KXAOCMAMDANICOMBO-28MAR": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-22",
 "final": false,
-"rows": 301
+"rows": 377
 },
 "KXAOCRUN-28": {
 "fetched": "2026-12-19",
@@ -3835,9 +3835,9 @@
 "rows": 686
 },
 "KXCPIPARTYCOMBO-30MAR": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-22",
 "final": false,
-"rows": 238
+"rows": 307
 },
 "KXCPSBOARDPRES-26NOV03": {
 "fetched": "2026-11-09",
@@ -5995,9 +5995,9 @@
 "rows": 47
 },
 "KXGAVOTECHARGE": {
-"fetched": "2026-12-19",
-"final": false,
-"rows": 447
+"fetched": "2026-12-22",
+"final": true,
+"rows": 450
 },
 "KXGDPPARTYCOMBO-30MAR": {
 "fetched": "2026-12-21",
@@ -11945,9 +11945,9 @@
 "rows": 35
 },
 "KXINXPARTYCOMBO-30JAN": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-22",
 "final": false,
-"rows": 284
+"rows": 358
 },
 "KXIRELANDPARTY": {
 "fetched": "2026-10-27",
@@ -13540,9 +13540,9 @@
 "rows": 85
 },
 "KXLEPENEURCOMBO-27JUN": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-22",
 "final": false,
-"rows": 289
+"rows": 376
 },
 "KXLESOTHOPARLI-28FEB17": {
 "fetched": "2026-12-15",
@@ -14248,6 +14248,11 @@
 "fetched": "2026-12-19",
 "final": false,
 "rows": 108
+},
+"KXMCENTEERUN-28": {
+"fetched": "2026-12-22",
+"final": false,
+"rows": 8
 },
 "KXMCMORROWDROPOUT-26": {
 "fetched": "2026-10-27",
@@ -24500,9 +24505,9 @@
 "rows": 31
 },
 "KXSAGAGOV-26DEC20": {
-"fetched": "2026-12-15",
-"final": false,
-"rows": 24
+"fetched": "2026-12-22",
+"final": true,
+"rows": 35
 },
 "KXSALOCAL-26NOV04": {
 "fetched": "2026-11-09",
