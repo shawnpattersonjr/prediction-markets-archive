@@ -16,7 +16,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 100   # room for the 1-hour retry below
+    timeout-minutes: 240   # a 70+ min Kalshi fetch, the 1-hour wait, and a second fetch
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
